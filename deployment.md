@@ -3,7 +3,9 @@
 **Primary host:** Vercel (Next.js UI + Route Handlers)  
 **Railway:** not required for Part 1 mentor demos  
 **Repo:** [github.com/Aryan999900/UrbanCompany](https://github.com/Aryan999900/UrbanCompany)  
-**App directory:** `AI-Discovery-Engine/web`
+**App directory:** `AI-Discovery-Engine/web`  
+**Production URL:** [https://web-delta-topaz-48.vercel.app](https://web-delta-topaz-48.vercel.app)  
+**Vercel project:** `out-of-time/web`
 
 ---
 
@@ -137,10 +139,10 @@ Or use the Vercel dashboard → **Deployments → Redeploy**.
 
 ## Quick checklist
 
-- [ ] GitHub repo connected to Vercel  
-- [ ] Root Directory = `AI-Discovery-Engine/web`  
-- [ ] Env vars set (at least `NEXT_PUBLIC_APP_URL`; Groq key if coding live)  
-- [ ] Production deploy green  
-- [ ] `/` shows 1,000 evidence items  
-- [ ] `/api/health` returns `ok: true`  
-- [ ] Share the **Vercel production URL** as the Part 1 link  
+- [ ] GitHub repo connected to Vercel *(CLI deploy done; link GitHub in Vercel → Settings → Git for auto-deploys)*  
+- [x] Root Directory = `AI-Discovery-Engine/web`  
+- [x] Env vars set (`NEXT_PUBLIC_APP_URL`, `ALLOW_STORE_RESET=false`; Groq key optional)  
+- [x] Production deploy green — https://web-delta-topaz-48.vercel.app  
+- [x] `/` shows 1,000 evidence items  
+- [x] `/api/health` returns `ok: true` (`corpus: "wave2-groq-1000"`)  
+- [x] Share the **Vercel production URL** as the Part 1 link  
