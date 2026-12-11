@@ -65,7 +65,7 @@ export default async function OpportunitiesPage() {
               {opp.title}
             </h2>
 
-            <div className="mt-3 rounded-lg border border-amber-200/80 bg-amber-50/80 px-3 py-2 text-xs text-amber-950">
+            <div className="callout callout--caution mt-3 px-3 py-2 text-xs">
               Bias: self-selected public posts · silent non-returners invisible ·
               counts ≠ customers
             </div>
@@ -146,7 +146,9 @@ export default async function OpportunitiesPage() {
                   Categories: {opp.segment_clues.categories.join(", ") || "unknown"}
                 </p>
                 <p>Cities: {opp.segment_clues.cities.join(", ") || "unknown"}</p>
-                <p className="mt-1 text-amber-900">{opp.segment_clues.caveat}</p>
+                <p className="mt-1 text-[var(--caution-fg)]">
+                  {opp.segment_clues.caveat}
+                </p>
               </div>
               <div>
                 <p className="uppercase tracking-wide text-zinc-500">

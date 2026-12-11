@@ -162,21 +162,24 @@ export default async function Home() {
                   style={{ width: `${reviewShare}%` }}
                 />
                 <div
-                  className="h-full"
-                  style={{
-                    width: `${100 - reviewShare}%`,
-                    background:
-                      "color-mix(in srgb, var(--warn) 55%, transparent)",
-                  }}
+                  className="progress-fill progress-fill--secondary h-full"
+                  style={{ width: `${100 - reviewShare}%` }}
                 />
               </div>
             </div>
+            <p className="mt-2 text-xs text-[var(--ink-muted)]">
+              <span className="legend-swatch legend-swatch--accent" /> solid =
+              store &amp; complaint reviews ·{" "}
+              <span className="legend-swatch legend-swatch--secondary" />{" "}
+              striped = other public talk
+            </p>
             <div className="mt-4 grid gap-3 sm:grid-cols-2">
               <Link
                 href="/evidence"
                 className="rounded-2xl bg-[var(--surface-muted)] px-4 py-3 transition hover:bg-[var(--accent-soft)]"
               >
                 <p className="text-sm">
+                  <span className="legend-swatch legend-swatch--accent mr-1.5" />
                   <span className="metric-value text-lg">
                     {reviewCount.toLocaleString()}
                   </span>{" "}
@@ -191,6 +194,7 @@ export default async function Home() {
                 className="rounded-2xl bg-[var(--surface-muted)] px-4 py-3 transition hover:bg-[var(--accent-soft)]"
               >
                 <p className="text-sm">
+                  <span className="legend-swatch legend-swatch--secondary mr-1.5" />
                   <span className="metric-value text-lg">
                     {otherCount.toLocaleString()}
                   </span>{" "}
@@ -225,7 +229,19 @@ export default async function Home() {
               return (
                 <li key={row.label}>
                   <div className="mb-1.5 flex justify-between gap-3 text-sm">
-                    <span className="font-medium">{row.label}</span>
+                    <span className="flex items-center gap-2 font-medium">
+                      <span
+                        className={
+                          row.tone === "ok"
+                            ? "status-dot status-dot--ok"
+                            : row.tone === "warn"
+                              ? "status-dot status-dot--warn"
+                              : "status-dot status-dot--muted"
+                        }
+                        aria-hidden
+                      />
+                      {row.label}
+                    </span>
                     <span className="tabular-nums text-[var(--ink-muted)]">
                       {row.n.toLocaleString()} · {pct}%
                     </span>
@@ -240,6 +256,8 @@ export default async function Home() {
                             : "progress-fill progress-fill--muted"
                       }
                       style={{ width: `${pct}%` }}
+                      role="img"
+                      aria-label={`${row.label}: ${pct}%`}
                     />
                   </div>
                 </li>

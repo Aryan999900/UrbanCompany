@@ -54,8 +54,8 @@ export default async function SourcesPage() {
                       source.permission_check === "pass"
                         ? "rounded bg-[var(--accent-soft)] px-2 py-0.5 text-xs text-[var(--accent-strong)]"
                         : source.permission_check === "conditional"
-                          ? "rounded bg-amber-100 px-2 py-0.5 text-xs text-amber-900"
-                          : "rounded bg-zinc-200 px-2 py-0.5 text-xs text-zinc-700"
+                          ? "rounded bg-[var(--caution-bg)] px-2 py-0.5 text-xs text-[var(--caution-fg)]"
+                          : "rounded bg-[var(--surface-muted)] px-2 py-0.5 text-xs text-[var(--ink-muted)]"
                     }
                   >
                     {source.permission_check}

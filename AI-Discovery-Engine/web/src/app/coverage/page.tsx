@@ -120,7 +120,7 @@ export default async function CoveragePage() {
                   <p className="font-medium">{row.source_id}</p>
                   <p className="max-w-xs text-xs text-zinc-500">{row.platform}</p>
                   {!row.customer_voice ? (
-                    <p className="mt-1 text-xs font-medium text-amber-800">
+                    <p className="mt-1 text-xs font-medium text-[var(--caution-fg)]">
                       company disclosure channel
                     </p>
                   ) : null}

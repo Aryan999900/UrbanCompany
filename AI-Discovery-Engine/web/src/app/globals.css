@@ -41,15 +41,31 @@
   inherits: true;
   initial-value: #0071e31a;
 }
+/* Wong / IBM-safe: bluish green + orange (not red–green only) */
 @property --ok {
   syntax: "<color>";
   inherits: true;
-  initial-value: #1f8a5b;
+  initial-value: #007a53;
 }
 @property --warn {
   syntax: "<color>";
   inherits: true;
   initial-value: #b85c00;
+}
+@property --caution-bg {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #fff4e5;
+}
+@property --caution-fg {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #5c3b00;
+}
+@property --caution-border {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #d97706;
 }
 @property --ink-muted {
   syntax: "<color>";
@@ -81,8 +97,11 @@
   --accent: #0071e3;
   --accent-strong: #0077ed;
   --accent-soft: #0071e31a;
-  --ok: #1f8a5b;
+  --ok: #007a53;
   --warn: #b85c00;
+  --caution-bg: #fff4e5;
+  --caution-fg: #5c3b00;
+  --caution-border: #c77700;
   --ink-muted: #6e6e73;
   --nav-bg: #fbfbfdcf;
   --focus: rgba(0, 113, 227, 0.45);
@@ -104,8 +123,11 @@ html.dark {
   --accent: #2997ff;
   --accent-strong: #409cff;
   --accent-soft: #2997ff29;
-  --ok: #30d158;
-  --warn: #ff9f0a;
+  --ok: #3dd68c;
+  --warn: #ffb340;
+  --caution-bg: #3a2a12;
+  --caution-fg: #ffd591;
+  --caution-border: #c77700;
   --ink-muted: #a1a1a6;
   --nav-bg: #161617c7;
   --focus: rgba(41, 151, 255, 0.55);
@@ -142,6 +164,9 @@ html {
     --accent-soft var(--theme-ease),
     --ok var(--theme-ease),
     --warn var(--theme-ease),
+    --caution-bg var(--theme-ease),
+    --caution-fg var(--theme-ease),
+    --caution-border var(--theme-ease),
     --ink-muted var(--theme-ease),
     --nav-bg var(--theme-ease),
     --wash-a var(--theme-ease),
@@ -621,22 +646,6 @@ html.dark .border-zinc-900\/15 {
   border-color: var(--border) !important;
 }
 
-html.dark .bg-amber-50\/70,
-html.dark .bg-amber-50\/80 {
-  background-color: rgba(255, 159, 10, 0.12) !important;
-}
-
-html.dark .text-amber-950,
-html.dark .text-amber-900,
-html.dark .text-amber-800 {
-  color: #ffd60a !important;
-}
-
-html.dark .border-amber-200\/80,
-html.dark .border-amber-700\/30 {
-  border-color: rgba(255, 159, 10, 0.28) !important;
-}
-
 .progress-track {
   height: 0.375rem;
   overflow: hidden;
@@ -650,16 +659,104 @@ html.dark .border-amber-700\/30 {
   background: var(--accent);
 }
 
+/* Patterns + hue so status is not color-only (color-blind safe) */
 .progress-fill--ok {
-  background: var(--ok);
+  background: repeating-linear-gradient(
+    90deg,
+    var(--ok) 0 6px,
+    color-mix(in srgb, var(--ok) 70%, #fff) 6px 10px
+  );
 }
 
 .progress-fill--warn {
-  background: var(--warn);
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--warn) 0 5px,
+    color-mix(in srgb, var(--warn) 55%, #000) 5px 9px
+  );
 }
 
 .progress-fill--muted {
-  background: color-mix(in srgb, var(--ink-muted) 55%, transparent);
+  background: repeating-linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--ink-muted) 50%, transparent) 0 3px,
+    transparent 3px 6px
+  );
+}
+
+.progress-fill--secondary {
+  background: repeating-linear-gradient(
+    45deg,
+    color-mix(in srgb, var(--ink-muted) 45%, var(--surface)) 0 6px,
+    color-mix(in srgb, var(--ink-muted) 25%, var(--surface)) 6px 12px
+  );
+}
+
+.callout {
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 0.75rem;
+  background: var(--surface-muted);
+  padding: 1rem 1.1rem;
+  color: var(--foreground);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.callout--caution {
+  border-left-color: var(--caution-border);
+  background: var(--caution-bg);
+  color: var(--caution-fg);
+}
+
+.callout--ok {
+  border-left-color: var(--ok);
+  background: color-mix(in srgb, var(--ok) 10%, var(--surface));
+  color: var(--foreground);
+}
+
+.status-dot {
+  display: inline-block;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.status-dot--ok {
+  background: var(--ok);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, #000 25%, transparent);
+}
+
+.status-dot--warn {
+  background: var(--warn);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, #000 25%, transparent);
+  border-radius: 2px;
+}
+
+.status-dot--muted {
+  background: transparent;
+  border: 1.5px dashed var(--ink-muted);
+}
+
+.legend-swatch {
+  display: inline-block;
+  width: 1rem;
+  height: 0.55rem;
+  border-radius: 2px;
+  vertical-align: middle;
+}
+
+.legend-swatch--accent {
+  background: var(--accent);
+}
+
+.legend-swatch--secondary {
+  background: repeating-linear-gradient(
+    45deg,
+    color-mix(in srgb, var(--ink-muted) 45%, var(--surface)) 0 4px,
+    color-mix(in srgb, var(--ink-muted) 25%, var(--surface)) 4px 8px
+  );
 }
 
 @keyframes rise-in {

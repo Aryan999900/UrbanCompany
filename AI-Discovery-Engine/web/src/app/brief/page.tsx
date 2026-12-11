@@ -131,9 +131,9 @@ export default async function BriefPage() {
         </div>
       </section>
 
-      <section className="mt-6 rounded-xl border border-dashed border-amber-700/40 bg-amber-50/80 p-6">
-        <h2 className="text-lg font-semibold text-amber-950">Limitations</h2>
-        <ul className="mt-3 list-disc space-y-2 pl-5 text-sm text-amber-950">
+      <section className="callout callout--caution mt-6">
+        <h2 className="text-lg font-semibold">Limitations</h2>
+        <ul className="mt-3 list-disc space-y-2 pl-5 text-sm">
           {brief.limitations.map((n) => (
             <li key={n}>{n}</li>
           ))}

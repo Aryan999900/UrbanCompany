@@ -24,7 +24,7 @@ export default async function ThemesPage() {
         }
       />
 
-      <div className="mb-6 rounded-xl border border-dashed border-amber-700/30 bg-amber-50/70 p-4 text-sm text-amber-950">
+      <div className="callout callout--caution mb-6">
         {snap.global_bias_banners[0]}
       </div>
 
@@ -104,7 +104,9 @@ export default async function ThemesPage() {
                 </dd>
               </div>
             </dl>
-            <p className="mt-3 text-xs text-amber-900">{theme.bias_banner}</p>
+            <p className="mt-3 text-xs text-[var(--caution-fg)]">
+              {theme.bias_banner}
+            </p>
           </article>
         ))}
       </div>

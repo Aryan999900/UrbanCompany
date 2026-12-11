@@ -227,7 +227,7 @@ export default async function EvidencePage({
                 {item.journey_moment}
               </span>
               {item.duplicate_of ? (
-                <span className="rounded bg-amber-100 px-2 py-0.5 text-amber-900">
+                <span className="rounded bg-[var(--caution-bg)] px-2 py-0.5 text-[var(--caution-fg)]">
                   dup of {item.duplicate_of}
                   {item.duplicate_disposition
                     ? ` · ${item.duplicate_disposition}`

@@ -251,7 +251,7 @@ export default async function EvidenceLogPage() {
                 className={
                   item.status === "pass"
                     ? "font-semibold text-[var(--ok)]"
-                    : "font-semibold text-amber-800"
+                    : "font-semibold text-[var(--caution-fg)]"
                 }
               >
                 {item.status === "pass" ? "PASS" : item.status.toUpperCase()}
@@ -266,9 +266,9 @@ export default async function EvidenceLogPage() {
           ))}
         </ul>
         {quality_checklist.open_risks.length > 0 && (
-          <div className="mt-6 rounded-lg border border-amber-900/15 bg-amber-50/80 p-4">
-            <p className="text-sm font-medium text-amber-950">Open risks</p>
-            <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-amber-950/80">
+          <div className="callout callout--caution mt-6">
+            <p className="text-sm font-medium">Open risks</p>
+            <ul className="mt-2 list-disc space-y-1 pl-5 text-sm opacity-90">
               {quality_checklist.open_risks.map((r) => (
                 <li key={r}>{r}</li>
               ))}
