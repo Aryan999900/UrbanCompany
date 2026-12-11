@@ -7,6 +7,11 @@ export type NavLink = {
 /** Primary destinations — flat labels, no step theater. */
 export const NAV_LINKS: NavLink[] = [
   { href: "/", label: "Home", match: ["/"] },
+  {
+    href: "/walkthrough",
+    label: "Tour",
+    match: ["/walkthrough", "/slide"],
+  },
   { href: "/sources", label: "Sources", match: ["/sources", "/coverage"] },
   { href: "/evidence", label: "Evidence", match: ["/evidence"] },
   { href: "/coding", label: "Coding", match: ["/coding"] },

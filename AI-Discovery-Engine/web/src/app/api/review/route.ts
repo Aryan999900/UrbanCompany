@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { applyReview, getReviewSummary } from "@/lib/review/apply";
 import type { ReviewRequest } from "@/lib/review/types";
+import { assertWritableOr403 } from "@/lib/mentor-guard";
 
 export async function GET() {
   const summary = await getReviewSummary();
@@ -8,6 +9,9 @@ export async function GET() {
 }
 
 export async function POST(request: Request) {
+  const locked = assertWritableOr403(request);
+  if (locked) return locked;
+
   const body = (await request.json()) as ReviewRequest;
   if (!body.evidence_id || !body.action) {
     return NextResponse.json(

@@ -51,6 +51,7 @@ In the Vercel project → **Settings → Environment Variables**, add at least:
 | `GROQ_TPD` | `200000` | Optional |
 | `CODING_CHUNK_SIZE` | `8` | Optional |
 | `ALLOW_STORE_RESET` | `false` for public mentor links | Recommended |
+| `RESEARCHER_PASSCODE` | Optional; if unset, production write APIs stay locked | Optional |
 
 Apply variables to **Production** (and Preview if you use PR previews).
 
@@ -139,10 +140,11 @@ Or use the Vercel dashboard → **Deployments → Redeploy**.
 
 ## Quick checklist
 
-- [ ] GitHub repo connected to Vercel *(CLI deploy done; link GitHub in Vercel → Settings → Git for auto-deploys)*  
+- [x] GitHub repo connected to Vercel (`Aryan999900/UrbanCompany` → `main`)  
 - [x] Root Directory = `AI-Discovery-Engine/web`  
 - [x] Env vars set (`NEXT_PUBLIC_APP_URL`, `ALLOW_STORE_RESET=false`; Groq key optional)  
 - [x] Production deploy green — https://web-delta-topaz-48.vercel.app  
 - [x] `/` shows 1,000 evidence items  
 - [x] `/api/health` returns `ok: true` (`corpus: "wave2-groq-1000"`)  
 - [x] Share the **Vercel production URL** as the Part 1 link  
+- [x] Mentor tour `/walkthrough` · one-slide `/slide` · Evidence Log `/evidence-log`  

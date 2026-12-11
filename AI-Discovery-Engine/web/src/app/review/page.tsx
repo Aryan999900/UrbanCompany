@@ -1,3 +1,4 @@
+import { MentorReadonlyBanner } from "@/components/MentorReadonlyBanner";
 import { PageHeader } from "@/components/PageHeader";
 import { ReviewPanel } from "@/components/ReviewPanel";
 import codebookV1 from "@/data/codebook.v1.json";
@@ -25,6 +26,7 @@ export default async function ReviewPage() {
         title="Review"
         lead={`Approve, fix, or exclude AI drafts. Corrections go into the quality log. Codebook ${codebook.version}.`}
       />
+      <MentorReadonlyBanner />
       <ReviewPanel
         initialItems={evidence}
         sources={sources.map((s) => s.source_id)}

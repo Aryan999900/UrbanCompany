@@ -46,9 +46,14 @@ export default async function Home() {
 
   const workspace = [
     {
+      href: "/walkthrough",
+      title: "Mentor tour",
+      body: "Five steps from corpus → themes → Evidence Log → Parts 2–3 handoff.",
+    },
+    {
       href: "/evidence",
       title: "Browse evidence",
-      body: `${evidence.length.toLocaleString()} items with provenance and filters.`,
+      body: `${evidence.length.toLocaleString()} Groq-coded items with provenance and filters.`,
     },
     {
       href: "/review",
@@ -66,14 +71,9 @@ export default async function Home() {
       body: "Golden set, agreement tables, and correction examples.",
     },
     {
-      href: "/coverage",
-      title: "Coverage",
-      body: "Source mix and funnel counts for Wave 1.",
-    },
-    {
       href: "/brief",
       title: "Discovery brief",
-      body: "Slide-ready handoff for interviews and metrics.",
+      body: "Slide-ready handoff for Parts 2–3 interviews and metrics.",
     },
   ];
 
@@ -94,6 +94,14 @@ export default async function Home() {
           reviewed, and compared so repeat-booking hypotheses stay tied to
           evidence.
         </p>
+        <div className="mt-6 flex flex-wrap justify-center gap-2">
+          <Link href="/walkthrough" className="btn-primary">
+            5-step mentor tour
+          </Link>
+          <Link href="/slide" className="btn-secondary">
+            One-slide workflow
+          </Link>
+        </div>
       </header>
 
       <section

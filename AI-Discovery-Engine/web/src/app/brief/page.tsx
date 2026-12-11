@@ -79,6 +79,58 @@ export default async function BriefPage() {
         </ul>
       </section>
 
+      <section className="mt-6 rounded-xl border border-zinc-900/10 bg-white/90 p-6 shadow-sm">
+        <h2 className="text-lg font-semibold">Handoff to Parts 2–3</h2>
+        <p className="mt-2 text-sm text-zinc-600">
+          Part 1 stops at evidence-linked hypotheses. Downstream work should
+          test — not assume — these claims.
+        </p>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          <div>
+            <h3 className="text-sm font-semibold">Part 2 — Metric design</h3>
+            <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm text-zinc-800">
+              <li>
+                Decompose 90-day repeat into next-need recognition → channel
+                choice → rebook → completion.
+              </li>
+              <li>
+                Separate post-job recovery / accountability loops from coupon
+                or price-led reactivation.
+              </li>
+              <li>
+                Treat public-item counts as sampling footprint only — never as
+                customer prevalence.
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h3 className="text-sm font-semibold">Part 3 — Interviews</h3>
+            <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm text-zinc-800">
+              <li>
+                Recruit returners and non-returners; ask what happened in the
+                days after the pro left.
+              </li>
+              <li>
+                Probe “accountability,” habit/saved-pro memory, and price
+                continuity on the second booking.
+              </li>
+              <li>
+                Use the interview gap questions above; keep UC product ideas
+                out of the script until claims are checked.
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div className="mt-4 flex flex-wrap gap-2">
+          <Link href="/slide" className="btn-secondary">
+            One-slide workflow
+          </Link>
+          <Link href="/walkthrough" className="btn-secondary">
+            Mentor tour
+          </Link>
+        </div>
+      </section>
+
       <section className="mt-6 rounded-xl border border-dashed border-amber-700/40 bg-amber-50/80 p-6">
         <h2 className="text-lg font-semibold text-amber-950">Limitations</h2>
         <ul className="mt-3 list-disc space-y-2 pl-5 text-sm text-amber-950">

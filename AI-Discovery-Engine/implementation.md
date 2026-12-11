@@ -267,16 +267,16 @@ Prefer **quality + diversity** over raw volume. A few dozen well-documented item
 
 ### Tasks
 
-| # | Task | Done when |
-|---|---|---|
-| 7.1 | Promote Vercel preview → production | Stable public URL (Part 1 engine link) |
-| 7.2 | If using Railway: pin production API URL + env parity with Vercel | UI talks to prod API; health check green |
-| 7.3 | Publish AI Evidence Log (in-app page and/or Doc with view-anyone access) | Sources/volume + golden set + corrections |
-| 7.4 | Write 1-slide workflow explanation content | Gather → analyze → themes → validate (+ where hosted) |
-| 7.5 | First-use path walkthrough (5 steps) on production | Matches architecture handoff |
-| 7.6 | Scrub PII; lock down write/admin routes for public mentor access | Safe open view; secrets not in client |
-| 7.7 | Optional Wave 2 collection for thin themes | Only if a critical gap is blocking comparison |
-| 7.8 | Handoff note to Parts 2–3 | Hypotheses + what interviews must check |
+| # | Task | Done when | Status |
+|---|---|---|---|
+| 7.1 | Promote Vercel preview → production | Stable public URL (Part 1 engine link) | Done — https://web-delta-topaz-48.vercel.app |
+| 7.2 | If using Railway: pin production API URL + env parity with Vercel | UI talks to prod API; health check green | N/A — Vercel-only for Part 1 |
+| 7.3 | Publish AI Evidence Log (in-app page and/or Doc with view-anyone access) | Sources/volume + golden set + corrections | Done — `/evidence-log` |
+| 7.4 | Write 1-slide workflow explanation content | Gather → analyze → themes → validate (+ where hosted) | Done — `/slide` |
+| 7.5 | First-use path walkthrough (5 steps) on production | Matches architecture handoff | Done — `/walkthrough` |
+| 7.6 | Scrub PII; lock down write/admin routes for public mentor access | Safe open view; secrets not in client | Done — PII on import + production write lock |
+| 7.7 | Optional Wave 2 collection for thin themes | Only if a critical gap is blocking comparison | Skipped — Groq-1000 corpus shipped |
+| 7.8 | Handoff note to Parts 2–3 | Hypotheses + what interviews must check | Done — `/brief` Parts 2–3 section |
 
 ### Deliverables (Part 1)
 

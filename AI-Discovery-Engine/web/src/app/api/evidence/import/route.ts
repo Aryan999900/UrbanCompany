@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { assertWritableOr403 } from "@/lib/mentor-guard";
 import { parseCsv } from "@/lib/store/csv";
 import type { EvidenceInput } from "@/lib/store/evidence-input";
 import { importEvidenceBatch } from "@/lib/store/repository";
@@ -30,6 +31,9 @@ function rowsToInputs(rows: Record<string, string>[]): EvidenceInput[] {
 }
 
 export async function POST(request: Request) {
+  const locked = assertWritableOr403(request);
+  if (locked) return locked;
+
   const contentType = request.headers.get("content-type") ?? "";
 
   let inputs: EvidenceInput[] = [];

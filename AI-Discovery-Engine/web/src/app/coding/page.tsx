@@ -1,4 +1,5 @@
 import { CodingPanel } from "@/components/CodingPanel";
+import { MentorReadonlyBanner } from "@/components/MentorReadonlyBanner";
 import { PageHeader } from "@/components/PageHeader";
 import { getCodingStatus } from "@/lib/coding/run";
 import { listEvidence } from "@/lib/store/repository";
@@ -15,6 +16,7 @@ export default async function CodingPage() {
         title="Coding"
         lead="AI writes draft labels. Observation stays separate from interpretation. Nothing is final until Review."
       />
+      <MentorReadonlyBanner />
       <CodingPanel initialStatus={status} />
     </main>
   );

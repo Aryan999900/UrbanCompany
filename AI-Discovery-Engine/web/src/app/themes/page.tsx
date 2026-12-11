@@ -68,8 +68,18 @@ export default async function ThemesPage() {
                 <dt className="uppercase tracking-wide text-zinc-500">
                   Supporting evidence IDs
                 </dt>
-                <dd className="mt-1 font-mono">
-                  {theme.evidence_ids.join(", ") || "—"}
+                <dd className="mt-1 flex flex-wrap gap-x-2 gap-y-1 font-mono">
+                  {theme.evidence_ids.length === 0
+                    ? "—"
+                    : theme.evidence_ids.map((id) => (
+                        <Link
+                          key={id}
+                          href={`/evidence?q=${encodeURIComponent(id)}`}
+                          className="text-[var(--accent-strong)] underline-offset-2 hover:underline"
+                        >
+                          {id}
+                        </Link>
+                      ))}
                 </dd>
               </div>
               <div>
@@ -77,8 +87,18 @@ export default async function ThemesPage() {
                   Counterevidence
                 </dt>
                 <dd className="mt-1">
-                  <span className="font-mono">
-                    {theme.counterevidence_ids.join(", ") || "none found"}
+                  <span className="flex flex-wrap gap-x-2 gap-y-1 font-mono">
+                    {theme.counterevidence_ids.length === 0
+                      ? "none found"
+                      : theme.counterevidence_ids.map((id) => (
+                          <Link
+                            key={id}
+                            href={`/evidence?q=${encodeURIComponent(id)}`}
+                            className="text-[var(--accent-strong)] underline-offset-2 hover:underline"
+                          >
+                            {id}
+                          </Link>
+                        ))}
                   </span>
                   <p className="mt-1 text-zinc-600">{theme.counterevidence_note}</p>
                 </dd>

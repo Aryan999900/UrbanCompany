@@ -111,8 +111,18 @@ export default async function OpportunitiesPage() {
                   Dates: {opp.evidence_footprint.date_range.min || "—"} →{" "}
                   {opp.evidence_footprint.date_range.max || "—"}
                 </p>
-                <p className="mt-1 font-mono">
-                  {opp.evidence_footprint.evidence_ids.join(", ") || "—"}
+                <p className="mt-1 flex flex-wrap gap-x-2 gap-y-1 font-mono">
+                  {opp.evidence_footprint.evidence_ids.length === 0
+                    ? "—"
+                    : opp.evidence_footprint.evidence_ids.map((id) => (
+                        <Link
+                          key={id}
+                          href={`/evidence?q=${encodeURIComponent(id)}`}
+                          className="text-[var(--accent-strong)] underline-offset-2 hover:underline"
+                        >
+                          {id}
+                        </Link>
+                      ))}
                 </p>
               </div>
               <div>
@@ -142,8 +152,18 @@ export default async function OpportunitiesPage() {
                 <p className="uppercase tracking-wide text-zinc-500">
                   Counterevidence
                 </p>
-                <p className="mt-1 font-mono">
-                  {opp.counterevidence.evidence_ids.join(", ") || "none matched"}
+                <p className="mt-1 flex flex-wrap gap-x-2 gap-y-1 font-mono">
+                  {opp.counterevidence.evidence_ids.length === 0
+                    ? "none matched"
+                    : opp.counterevidence.evidence_ids.map((id) => (
+                        <Link
+                          key={id}
+                          href={`/evidence?q=${encodeURIComponent(id)}`}
+                          className="text-[var(--accent-strong)] underline-offset-2 hover:underline"
+                        >
+                          {id}
+                        </Link>
+                      ))}
                 </p>
                 <p className="mt-1">{opp.counterevidence.note}</p>
               </div>

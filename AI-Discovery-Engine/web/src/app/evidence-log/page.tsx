@@ -37,13 +37,34 @@ export default async function EvidenceLogPage() {
     <main className="page-shell">
       <PageHeader
         title="Quality log"
-        lead={`Golden set, agreement scores, and correction examples. ${golden_set.sample_size_caveat}`}
+        lead={`AI Evidence Log for Part 1 mentors. Golden set, agreement scores, and correction examples. ${golden_set.sample_size_caveat}`}
         actions={
-          <Link href="/brief" className="btn-secondary">
-            View brief
-          </Link>
+          <>
+            <Link href="/slide" className="btn-secondary">
+              One-slide
+            </Link>
+            <Link href="/brief" className="btn-secondary">
+              View brief
+            </Link>
+          </>
         }
       />
+
+      <div className="mb-6 rounded-xl border border-dashed border-[var(--border)] bg-[var(--surface-muted)] p-4 text-sm text-[var(--ink-muted)]">
+        <p>
+          <span className="font-medium text-[var(--foreground)]">
+            Live corpus:
+          </span>{" "}
+          Wave 2 Groq-coded set ({log.sources_and_volume.evidence_n.toLocaleString()}{" "}
+          public items). Golden-set agreement still audits the Wave 1
+          human-labeled sample (n={agreement.n}) — do not treat Groq drafts as
+          reviewed findings.
+        </p>
+        <p className="mt-2">
+          Share this page URL as the viewable AI Evidence Log. PII is redacted
+          on import; production write APIs stay locked for mentor links.
+        </p>
+      </div>
 
       <section className="mb-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {[
