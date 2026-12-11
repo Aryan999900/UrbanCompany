@@ -7,7 +7,7 @@ const FLOW = [
   {
     title: "Gather",
     detail:
-      "Permission-gated public sources → 1,000 Wave 2 items (Android, Trustpilot, complaints, Reddit, YouTube).",
+      "Permission-gated public sources → 1,000 Groq-coded Wave 2 items + 30 human-reviewed Wave 1 items for findings.",
   },
   {
     title: "Analyze",

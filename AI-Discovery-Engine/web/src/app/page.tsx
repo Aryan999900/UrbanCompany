@@ -53,7 +53,7 @@ export default async function Home() {
     {
       href: "/evidence",
       title: "Browse evidence",
-      body: `${evidence.length.toLocaleString()} Groq-coded items with provenance and filters.`,
+      body: `${evidence.length.toLocaleString()} items (Groq drafts + human-reviewed Wave 1) with provenance and filters.`,
     },
     {
       href: "/review",
@@ -118,15 +118,16 @@ export default async function Home() {
                 {evidence.length.toLocaleString()}
               </p>
               <p className="mt-4 max-w-xl text-[0.95rem] leading-relaxed text-[var(--ink-muted)]">
-                Wave 2 Groq-coded corpus.{" "}
+                Live corpus:{" "}
                 <span className="font-medium text-[var(--foreground)]">
-                  {reviewCount.toLocaleString()} store & complaint reviews
-                </span>
-                , and{" "}
-                <span className="font-medium text-[var(--foreground)]">
-                  {otherCount.toLocaleString()} other conversations
+                  {humanChecked.toLocaleString()} human-reviewed Wave 1
                 </span>{" "}
-                from forums and video comments.
+                items for themes/findings, plus{" "}
+                <span className="font-medium text-[var(--foreground)]">
+                  {byStatus.ai_draft.toLocaleString()} Groq drafts
+                </span>{" "}
+                for scale ({reviewCount.toLocaleString()} store & complaint ·{" "}
+                {otherCount.toLocaleString()} other).
               </p>
             </div>
 

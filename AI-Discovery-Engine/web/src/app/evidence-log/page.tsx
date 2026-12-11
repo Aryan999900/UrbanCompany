@@ -55,10 +55,12 @@ export default async function EvidenceLogPage() {
           <span className="font-medium text-[var(--foreground)]">
             Live corpus:
           </span>{" "}
-          Wave 2 Groq-coded set ({log.sources_and_volume.evidence_n.toLocaleString()}{" "}
-          public items). Golden-set agreement still audits the Wave 1
-          human-labeled sample (n={agreement.n}) — do not treat Groq drafts as
-          reviewed findings.
+          {log.sources_and_volume.evidence_n.toLocaleString()} public items —
+          1,000 Groq drafts plus{" "}
+          {log.sources_and_volume.reviewed_or_corrected.toLocaleString()}{" "}
+          human-reviewed Wave 1 items (themes/findings use the reviewed pool
+          only). Golden-set agreement audits n={agreement.n} — do not treat Groq
+          drafts as findings.
         </p>
         <p className="mt-2">
           Share this page URL as the viewable AI Evidence Log. PII is redacted

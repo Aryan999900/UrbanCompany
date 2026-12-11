@@ -144,7 +144,7 @@ Or use the Vercel dashboard → **Deployments → Redeploy**.
 - [x] Root Directory = `AI-Discovery-Engine/web`  
 - [x] Env vars set (`NEXT_PUBLIC_APP_URL`, `ALLOW_STORE_RESET=false`; Groq key optional)  
 - [x] Production deploy green — https://web-delta-topaz-48.vercel.app  
-- [x] `/` shows 1,000 evidence items  
-- [x] `/api/health` returns `ok: true` (`corpus: "wave2-groq-1000"`)  
+- [x] `/` shows ~1,030 evidence items (1,000 Groq + 30 Wave 1 reviewed)  
+- [x] `/api/health` returns `ok: true` (`corpus: "wave2-groq-1000-plus-wave1-reviewed-30"`)  
 - [x] Share the **Vercel production URL** as the Part 1 link  
 - [x] Mentor tour `/walkthrough` · one-slide `/slide` · Evidence Log `/evidence-log`  

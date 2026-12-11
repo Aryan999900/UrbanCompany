@@ -18,7 +18,7 @@ export default async function CoveragePage() {
     <main className="page-shell">
       <PageHeader
         title="Coverage map"
-        lead="Wave 2 Groq-coded corpus (1,000 public items). Counts are public items — not customers."
+        lead="Live corpus: 1,000 Groq drafts + 30 human-reviewed Wave 1 items. Counts are public items — not customers."
         actions={
           <Link href="/sources" className="btn-secondary">
             Source register
@@ -58,9 +58,10 @@ export default async function CoveragePage() {
       </section>
 
       <section className="mb-8 rounded-xl border border-zinc-900/10 bg-white/90 p-6 shadow-sm">
-        <h2 className="text-lg font-semibold">Items by source (Groq-coded)</h2>
+        <h2 className="text-lg font-semibold">Items by source</h2>
         <p className="mt-1 text-sm text-zinc-500">
-          Live site shows only Groq-coded items (stop target 1,000).
+          Groq-coded Wave 2 scale plus restored Wave 1 human-reviewed items used
+          for themes and opportunities.
         </p>
         <ul className="mt-5 grid gap-3 sm:grid-cols-2">
           {bySource.map(([id, n]) => (

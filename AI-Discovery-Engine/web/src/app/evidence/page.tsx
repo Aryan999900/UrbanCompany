@@ -112,7 +112,7 @@ export default async function EvidencePage({
     <main className="page-shell">
       <PageHeader
         title="Evidence"
-        lead={`${evidence.length} matching · ${allEvidence.length} total (Groq-coded Wave 2) · page ${safePage}/${pageCount}. Bulk imports stay ai_draft until reviewed.`}
+        lead={`${evidence.length} matching · ${allEvidence.length} total (Groq drafts + Wave 1 reviewed) · page ${safePage}/${pageCount}. Bulk imports stay ai_draft until reviewed.`}
         actions={
           <Link href="/evidence/import" className="btn-primary">
             Import evidence

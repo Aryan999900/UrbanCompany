@@ -7,7 +7,7 @@ const STEPS = [
   {
     n: 1,
     title: "See the corpus",
-    body: "Home shows 1,000 Groq-coded public items and the source mix. Counts are public posts — not customers.",
+    body: "Home shows ~1,030 public items (1,000 Groq drafts + 30 human-reviewed). Counts are public posts — not customers.",
     href: "/",
     cta: "Open Home",
   },

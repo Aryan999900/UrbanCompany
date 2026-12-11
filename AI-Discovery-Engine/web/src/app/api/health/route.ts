@@ -8,7 +8,7 @@ export async function GET() {
   return NextResponse.json({
     ok: true,
     phase: 6,
-    corpus: "wave2-groq-1000",
+    corpus: "wave2-groq-1000-plus-wave1-reviewed-30",
     hosting: {
       ui: "vercel",
       backend: "not_required",
