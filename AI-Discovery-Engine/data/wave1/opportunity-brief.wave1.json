@@ -1,0 +1,74 @@
+{
+  "generated_at": "2026-12-10T18:22:53.643Z",
+  "wave": "wave1",
+  "codebook_version": "v1",
+  "synthesis_version": "synthesis-v1",
+  "headline": "Wave 1 public items surface provisional 90-day repeat hypotheses around post-job continuity, trust recovery, and fragile habit — not coupons. Counts are public items only.",
+  "slide_ready_bullets": [
+    "OPP-02: Restore accountability after a broken job so local exit is not the default (7 public items, not customers; rank 1)",
+    "OPP-01: Make the next need feel continuous after a completed booking (7 public items, not customers; rank 2)",
+    "OPP-05: Close the loop after complaints so silence does not equal churn (4 public items, not customers; rank 3)",
+    "OPP-03: Amplify saved-pro / multi-category habit without inventing need (5 public items, not customers; rank 4)",
+    "OPP-04: Clarify price continuity between first job and the next booking (1 public items, not customers; rank 5)"
+  ],
+  "shortlist": [
+    {
+      "opportunity_id": "OPP-02",
+      "title": "Restore accountability after a broken job so local exit is not the default",
+      "why_it_matters": "When quality/trust breaks, people want a responsible fix. If support fails, they exit to a neighbour/local technician who ‘holds accountability’.",
+      "public_item_count": 7,
+      "research_implication": "Ask non-returners what ‘accountability’ meant and whether any post-job proof, warranty path, or named owner would have changed the next booking."
+    },
+    {
+      "opportunity_id": "OPP-01",
+      "title": "Make the next need feel continuous after a completed booking",
+      "why_it_matters": "After a job (or failed plan), people need a clear, low-friction path for the next related need — without opaque reschedules or feeling trapped in a package.",
+      "public_item_count": 7,
+      "research_implication": "Interview returners vs non-returners about what happened in the 1–2 weeks after completion and at the next household need. Map product surfaces that could reconnect without coupons."
+    },
+    {
+      "opportunity_id": "OPP-05",
+      "title": "Close the loop after complaints so silence does not equal churn",
+      "why_it_matters": "When something goes wrong, people need a visible resolution path. Unresolved loops coincide with stated non-return.",
+      "public_item_count": 4,
+      "research_implication": "Probe what ‘resolved’ means to customers post-job, and which signals (owner, timeline, proof) would make them willing to book again within 90 days."
+    },
+    {
+      "opportunity_id": "OPP-03",
+      "title": "Amplify saved-pro / multi-category habit without inventing need",
+      "why_it_matters": "Returners already use UC as a default or rebook the same pro. The tension is helping the next household need land in-app when habit is fragile.",
+      "public_item_count": 5,
+      "research_implication": "With returners, document how they remember the pro/category next time. Test whether post-job artifacts (checklist, pro memory) increase next-need consideration without pushing unneeded services."
+    },
+    {
+      "opportunity_id": "OPP-04",
+      "title": "Clarify price continuity between first job and the next booking",
+      "why_it_matters": "Customers who already tried UC can feel betrayed by opaque renewal or add-on jumps when they attempt to continue.",
+      "public_item_count": 1,
+      "research_implication": "In interviews, separate ‘too expensive vs local’ from ‘price changed after I became a customer’. Do not propose discounts as the solution."
+    }
+  ],
+  "interview_gap_questions": [
+    "What did you expect in the hours/days after the professional left?",
+    "When the next home need appeared, what did you do first — and why that channel?",
+    "If you did not book UC again, was it active rejection, forgetting, or a better local option?",
+    "What would ‘accountability’ after a bad job look like without a discount?",
+    "How do you remember a good pro or service category for next time?",
+    "Did price feel different on the second booking or renewal versus the first?"
+  ],
+  "metric_handoff_notes": [
+    "Decompose 90-day repeat into: next-need recognition → channel choice → successful rebook → completion.",
+    "Product can influence customer-side memory, proof, recovery, and cross-category consideration — not professional earnings or coupons.",
+    "Public non-return statements ≠ official non-repeat within 90 days."
+  ],
+  "limitations": [
+    "Public posts are self-selected and often over-represent strong negative (or promotional) experiences.",
+    "Customers who never return and never post are invisible here — repeat status stays unknown unless stated.",
+    "Counts are analyzed public items, not Urban Company customers or 90-day repeat rates.",
+    "Company disclosures are business context only and are excluded from customer-opportunity footprints.",
+    "Synthesis used only reviewed/corrected customer-voice items.",
+    "Opportunity ranking is provisional; volume ≠ impact.",
+    "No customer-level 90-day repeat rates or prevalence claims are supported by this corpus.",
+    "Golden-set agreement (n≈20) is a quality audit sample, not a reliability guarantee."
+  ]
+}

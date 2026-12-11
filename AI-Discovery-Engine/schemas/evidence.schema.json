@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://urbancompany.local/schemas/evidence.schema.json",
+  "title": "EvidenceItem",
+  "type": "object",
+  "required": [
+    "evidence_id",
+    "source_id",
+    "source_locator",
+    "collected_at",
+    "access_method",
+    "content_excerpt",
+    "service_category",
+    "city",
+    "household_context",
+    "discovery_channel",
+    "booking_or_repeat_status",
+    "journey_moment",
+    "codes",
+    "review_status"
+  ],
+  "properties": {
+    "evidence_id": { "type": "string", "pattern": "^EV-\\d{4,}$" },
+    "source_id": { "type": "string" },
+    "source_locator": { "type": "string" },
+    "published_at": { "type": ["string", "null"] },
+    "collected_at": { "type": "string" },
+    "access_method": {
+      "type": "string",
+      "enum": ["manual", "official_api", "permitted_export", "other_permitted"]
+    },
+    "content_excerpt": { "type": "string" },
+    "excerpt_is_translation_or_paraphrase": { "type": "boolean", "default": false },
+    "service_category": { "type": "string" },
+    "city": { "type": "string" },
+    "household_context": { "type": "string" },
+    "discovery_channel": { "type": "string" },
+    "booking_or_repeat_status": {
+      "type": "string",
+      "enum": [
+        "stated_repeat",
+        "stated_non_return",
+        "not_stated",
+        "unknown",
+        "insufficient_timing"
+      ]
+    },
+    "journey_moment": {
+      "type": "string",
+      "enum": [
+        "need_trigger",
+        "discovery",
+        "booking",
+        "service_completion",
+        "follow_up",
+        "later_need",
+        "repeat_decision",
+        "other",
+        "unknown"
+      ]
+    },
+    "codes": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "sentiment": {
+      "type": ["string", "null"],
+      "enum": ["positive", "negative", "mixed", "neutral", "unknown", null]
+    },
+    "review_status": {
+      "type": "string",
+      "enum": ["pending", "ai_draft", "reviewed", "corrected", "excluded"]
+    },
+    "duplicate_of": { "type": ["string", "null"] },
+    "duplicate_disposition": {
+      "type": ["string", "null"],
+      "enum": ["include", "exclude", "merge", null]
+    },
+    "ai_output": { "type": ["string", "null"] },
+    "corrected_output": { "type": ["string", "null"] },
+    "correction_reason": { "type": ["string", "null"] },
+    "exclusion_or_correction_reason": { "type": ["string", "null"] },
+    "codebook_version": { "type": "string" }
+  },
+  "additionalProperties": false
+}

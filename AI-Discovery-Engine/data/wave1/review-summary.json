@@ -1,0 +1,11 @@
+{
+  "wave": "wave1",
+  "total": 30,
+  "reviewed": 20,
+  "corrected": 10,
+  "excluded": 0,
+  "ai_draft": 0,
+  "corrections": 10,
+  "ready_for_synthesis": true,
+  "phase6_golden_set": true
+}

@@ -1,0 +1,136 @@
+[
+  {
+    "source_id": "SRC-APP-IOS",
+    "source_class": "app_review",
+    "platform": "Apple App Store — Urban Company",
+    "query_or_selection_rule": "Public UC iOS reviews; prefer text reviews in core categories; window per source-mix.md",
+    "date_window": "2023-01-01_to_collection_date",
+    "access_method": "other_permitted",
+    "permission_check": "pass",
+    "permission_notes": "Wave 2 balanced: App Store public reviews (IN preferred).",
+    "found": 389,
+    "screened": 389,
+    "included": 291,
+    "excluded": 1,
+    "exclusion_reasons": []
+  },
+  {
+    "source_id": "SRC-APP-ANDROID",
+    "source_class": "app_review",
+    "platform": "Google Play — Urban Company",
+    "query_or_selection_rule": "Public UC Android reviews with ≥20 chars of text; Wave 1 manual + Wave 2 bulk newest",
+    "date_window": "2023-01-01_to_collection_date",
+    "access_method": "other_permitted",
+    "permission_check": "pass",
+    "permission_notes": "Wave 2 balanced: capped Play bulk so other classes are comparable.",
+    "found": 1804,
+    "screened": 1804,
+    "included": 294,
+    "excluded": 154,
+    "exclusion_reasons": [
+      "EX-TOO-SHORT",
+      "EX-DUP-WAVE1"
+    ]
+  },
+  {
+    "source_id": "SRC-TRUSTPILOT",
+    "source_class": "complaint_review",
+    "platform": "Trustpilot",
+    "query_or_selection_rule": "Public UC / home-service related reviews and complaint narratives",
+    "date_window": "2023-01-01_to_collection_date",
+    "access_method": "other_permitted",
+    "permission_check": "pass",
+    "permission_notes": "Wave 2 balanced: Trustpilot public pages via WebFetch.",
+    "found": 73,
+    "screened": 73,
+    "included": 73,
+    "excluded": 18,
+    "exclusion_reasons": [
+      "EX-NON-INDIA",
+      "EX-INSTAHELP-PRIMARY",
+      "complaint_skew"
+    ]
+  },
+  {
+    "source_id": "SRC-COMPLAINT",
+    "source_class": "complaint_review",
+    "platform": "Public consumer complaint forums",
+    "query_or_selection_rule": "Public threads mentioning Urban Company or home-service booking issues in India",
+    "date_window": "2023-01-01_to_collection_date",
+    "access_method": "other_permitted",
+    "permission_check": "pass",
+    "permission_notes": "Wave 2 balanced: Mouthshut public review pages via browser.",
+    "found": 294,
+    "screened": 294,
+    "included": 294,
+    "excluded": 4,
+    "exclusion_reasons": []
+  },
+  {
+    "source_id": "SRC-REDDIT",
+    "source_class": "reddit",
+    "platform": "Reddit — India city / household communities",
+    "query_or_selection_rule": "Public posts/comments on home services, cleaners, AC, plumbers, salon-at-home, UC",
+    "date_window": "2023-01-01_to_collection_date",
+    "access_method": "other_permitted",
+    "permission_check": "pass",
+    "permission_notes": "Wave 2 balanced: public Reddit thread JSON via WebFetch.",
+    "found": 303,
+    "screened": 303,
+    "included": 303,
+    "excluded": 8,
+    "exclusion_reasons": [
+      "EX-PRO-ONLY",
+      "EX-OFFTOPIC",
+      "thin_one_liners"
+    ]
+  },
+  {
+    "source_id": "SRC-YOUTUBE",
+    "source_class": "youtube",
+    "platform": "YouTube comments",
+    "query_or_selection_rule": "Comments under India home-cleaning / AC service / salon-at-home videos",
+    "date_window": "2023-01-01_to_collection_date",
+    "access_method": "other_permitted",
+    "permission_check": "pass",
+    "permission_notes": "Wave 2 balanced: YouTube comments via Piped public API.",
+    "found": 321,
+    "screened": 321,
+    "included": 293,
+    "excluded": 2,
+    "exclusion_reasons": []
+  },
+  {
+    "source_id": "SRC-SOCIAL",
+    "source_class": "social",
+    "platform": "Public social (X/Twitter or similar)",
+    "query_or_selection_rule": "Public posts about booking home services in India / Urban Company",
+    "date_window": "2023-01-01_to_collection_date",
+    "access_method": "manual",
+    "permission_check": "exclude",
+    "permission_notes": "Wave 1: excluded — public collection without login wall not reliable",
+    "found": 12,
+    "screened": 12,
+    "included": 0,
+    "excluded": 12,
+    "exclusion_reasons": [
+      "EX-TOS",
+      "login_wall_or_unstable_public_access"
+    ]
+  },
+  {
+    "source_id": "SRC-EARNINGS",
+    "source_class": "company_disclosure",
+    "platform": "Urban Company public shareholder letters / earnings materials",
+    "query_or_selection_rule": "Public IR / filings mentioning retention, repeat, or customer cohorts",
+    "date_window": "2023-01-01_to_collection_date",
+    "access_method": "other_permitted",
+    "permission_check": "pass",
+    "permission_notes": "Business context only — never customer voice",
+    "found": 5,
+    "screened": 4,
+    "included": 2,
+    "excluded": 0,
+    "exclusion_reasons": []
+  }
+]

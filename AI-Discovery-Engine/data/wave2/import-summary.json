@@ -1,0 +1,12 @@
+{
+  "wave": "wave2",
+  "source": "SRC-APP-ANDROID",
+  "raw_fetched": 1800,
+  "imported": 1646,
+  "skipped_short": 0,
+  "skipped_dup_wave1": 154,
+  "wave1_kept": 30,
+  "total_corpus": 1676,
+  "review_status_wave2": "ai_draft",
+  "note": "Wave 2 items are AI drafts (heuristic). Wave 1 curated reviewed/corrected items remain the synthesis pool until Wave 2 is reviewed."
+}

@@ -1,0 +1,32 @@
+{
+  "total": 1550,
+  "wave1": 30,
+  "wave2": 1520,
+  "by_source": {
+    "SRC-APP-ANDROID": 294,
+    "SRC-TRUSTPILOT": 73,
+    "SRC-COMPLAINT": 294,
+    "SRC-REDDIT": 303,
+    "SRC-YOUTUBE": 293,
+    "SRC-EARNINGS": 2,
+    "SRC-APP-IOS": 291
+  },
+  "soft_caps": {
+    "SRC-COMPLAINT": 320,
+    "SRC-TRUSTPILOT": 320,
+    "SRC-REDDIT": 320,
+    "SRC-YOUTUBE": 320,
+    "SRC-APP-ANDROID": 320,
+    "SRC-APP-IOS": 320
+  },
+  "target_total": 1550,
+  "available_before_cap": {
+    "SRC-COMPLAINT": 313,
+    "SRC-TRUSTPILOT": 67,
+    "SRC-REDDIT": 367,
+    "SRC-YOUTUBE": 319,
+    "SRC-APP-ANDROID": 1646,
+    "SRC-APP-IOS": 3136
+  },
+  "note": "Non-app sources maximized; Android/iOS fill remainder evenly. Synthesis still Wave 1 reviewed/corrected until Wave 2 reviewed."
+}

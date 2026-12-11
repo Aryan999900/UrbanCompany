@@ -1,0 +1,308 @@
+{
+  "version": "v1",
+  "updated_at": "2026-12-10",
+  "notes": "Phase 4 hardened codebook after human review of Wave 1 AI drafts. Clarifies company-disclosure handling, trust-barrier vs habit-driver confusion, and price-renewal friction. Do not infer labels from stereotypes, usernames, or sentiment alone.",
+  "dimensions": [
+    {
+      "id": "journey_moment",
+      "label": "Journey moment",
+      "codes": [
+        {
+          "code": "need_trigger",
+          "definition": "Moment the person realizes a home service is needed.",
+          "positive_example": "AC stopped cooling before guests arrived.",
+          "negative_example": "General rant with no need moment.",
+          "do_not_infer": "Do not invent urgency from a low star rating alone."
+        },
+        {
+          "code": "discovery",
+          "definition": "How they found a provider or UC.",
+          "positive_example": "Saw the app after a neighbour mentioned it.",
+          "negative_example": "Service quality complaint with no discovery story.",
+          "do_not_infer": "Do not infer discovery channel from platform of the post."
+        },
+        {
+          "code": "booking",
+          "definition": "Choosing, scheduling, or paying for a booking.",
+          "positive_example": "Booked same-day slot in the app.",
+          "negative_example": "Post-service complaint only.",
+          "do_not_infer": "Mention of UC brand alone is not a booking statement."
+        },
+        {
+          "code": "service_completion",
+          "definition": "What happened when the job finished / immediate aftermath.",
+          "positive_example": "Pro left and I expected a checklist / photo.",
+          "negative_example": "Need trigger with no completion described.",
+          "do_not_infer": "Do not assume completion from a rating."
+        },
+        {
+          "code": "follow_up",
+          "definition": "Contact, redo, complaint, or warranty after the job.",
+          "positive_example": "Had to call support the next day.",
+          "negative_example": "First-time consideration with no prior job.",
+          "do_not_infer": "Support anger ≠ follow-up unless stated."
+        },
+        {
+          "code": "later_need",
+          "definition": "A subsequent household need after an earlier service.",
+          "positive_example": "Needed plumbing two months after a clean.",
+          "negative_example": "Single service story with no later need.",
+          "do_not_infer": "Do not invent later need from silence."
+        },
+        {
+          "code": "repeat_decision",
+          "definition": "Explicit choice to book again or not.",
+          "positive_example": "I did not book again; called the local guy.",
+          "negative_example": "One-off complaint with no next-step statement.",
+          "do_not_infer": "Never infer repeat/non-return from sentiment."
+        },
+        {
+          "code": "other",
+          "definition": "Relevant home-service talk that does not fit above.",
+          "positive_example": "General trust discussion about at-home salon.",
+          "negative_example": "Off-topic spam.",
+          "do_not_infer": "Prefer unknown over forcing other."
+        },
+        {
+          "code": "unknown",
+          "definition": "Journey moment not identifiable from the excerpt.",
+          "positive_example": "Ambiguous one-liner.",
+          "negative_example": "Clear need_trigger text.",
+          "do_not_infer": "Default when unclear."
+        }
+      ]
+    },
+    {
+      "id": "need_expectation",
+      "label": "Need / expectation",
+      "codes": [
+        {
+          "code": "expect_quality_consistency",
+          "definition": "Expects reliable quality across visits/pros.",
+          "positive_example": "Different pro each time, quality varies.",
+          "negative_example": "Price complaint only.",
+          "do_not_infer": "Do not assume quality concern from any negative review."
+        },
+        {
+          "code": "expect_post_job_proof",
+          "definition": "Expects photos, checklist, summary, or confirmation after job.",
+          "positive_example": "Wanted before/after photos.",
+          "negative_example": "Booking UX complaint only.",
+          "do_not_infer": "Do not invent expectation if not stated."
+        },
+        {
+          "code": "expect_easy_rebook",
+          "definition": "Expects easy rebooking / remembering preferences.",
+          "positive_example": "Had to re-enter everything next time.",
+          "negative_example": "First booking only.",
+          "do_not_infer": "Silence after a job ≠ rebook expectation."
+        },
+        {
+          "code": "expect_trust_safety",
+          "definition": "Expects verified, safe, trustworthy pros at home.",
+          "positive_example": "Worried about strangers at home.",
+          "negative_example": "App crash complaint.",
+          "do_not_infer": "Gender/family stereotypes must not invent this code."
+        },
+        {
+          "code": "expect_fair_price_transparency",
+          "definition": "Expects clear pricing without surprise add-ons or opaque renewal jumps (descriptive only; no coupon solutions).",
+          "positive_example": "Renewal price jumped sharply after first cleaning subscription.",
+          "negative_example": "Quality praise only.",
+          "do_not_infer": "Do not prescribe discounts as the insight."
+        },
+        {
+          "code": "need_urgent_same_day",
+          "definition": "Need is urgent / same-day / emergency-like.",
+          "positive_example": "Needed plumber tonight.",
+          "negative_example": "Planned deep clean before festival stated as planned.",
+          "do_not_infer": "Complaint intensity ≠ urgency."
+        },
+        {
+          "code": "need_planned_seasonal",
+          "definition": "Need is planned, seasonal, or festival-linked.",
+          "positive_example": "Booked cleaning before Diwali every year.",
+          "negative_example": "Emergency AC failure.",
+          "do_not_infer": "Date of post alone ≠ planned need."
+        }
+      ]
+    },
+    {
+      "id": "decision_trigger",
+      "label": "Decision trigger",
+      "codes": [
+        {
+          "code": "trigger_breakdown",
+          "definition": "Appliance/home failure triggers search.",
+          "positive_example": "AC not cooling.",
+          "negative_example": "Routine salon booking.",
+          "do_not_infer": "Brand mention alone ≠ breakdown."
+        },
+        {
+          "code": "trigger_social_proof",
+          "definition": "Neighbour, family, WhatsApp, or review prompts action.",
+          "positive_example": "Sister shared a WhatsApp contact.",
+          "negative_example": "Self-initiated app browse with no social mention.",
+          "do_not_infer": "Posted on Reddit ≠ social-proof trigger."
+        },
+        {
+          "code": "trigger_life_event",
+          "definition": "Move-in, guests, renovation, festival, newborn, etc.",
+          "positive_example": "Moving into a new flat.",
+          "negative_example": "Generic 'bad service'.",
+          "do_not_infer": "Do not infer life events from names."
+        },
+        {
+          "code": "trigger_reminder_external",
+          "definition": "External reminder (season, smell, visible dirt) without app nudge stated.",
+          "positive_example": "Monsoon damp smell reminded me to deep clean.",
+          "negative_example": "In-app notification story (code only if stated).",
+          "do_not_infer": "Do not invent UC notification unless stated."
+        }
+      ]
+    },
+    {
+      "id": "alternative_workaround",
+      "label": "Alternative / workaround",
+      "codes": [
+        {
+          "code": "alt_local_pro",
+          "definition": "Uses local independent professional.",
+          "positive_example": "Called the society electrician.",
+          "negative_example": "Stayed in-app without alternative mentioned.",
+          "do_not_infer": "Requires an explicit local/society/regular technician alternative. Do not infer from non-return alone."
+        },
+        {
+          "code": "alt_neighbour_family_referral",
+          "definition": "Relies on neighbour/family referral network.",
+          "positive_example": "Neighbour's maid's husband does plumbing.",
+          "negative_example": "Google search only.",
+          "do_not_infer": "City subreddit post ≠ referral."
+        },
+        {
+          "code": "alt_whatsapp_group",
+          "definition": "Uses WhatsApp groups for leads.",
+          "positive_example": "Asked in society WhatsApp group.",
+          "negative_example": "App store review with no WhatsApp mention.",
+          "do_not_infer": "Do not invent WhatsApp."
+        },
+        {
+          "code": "alt_diy_or_delay",
+          "definition": "Does it themselves or delays the job.",
+          "positive_example": "Postponed deep clean; wiped myself.",
+          "negative_example": "Completed UC booking story.",
+          "do_not_infer": "Silence ≠ DIY."
+        },
+        {
+          "code": "alt_competitor_app",
+          "definition": "Uses another marketplace/app.",
+          "positive_example": "Switched to another home-services app.",
+          "negative_example": "Local guy only.",
+          "do_not_infer": "Do not invent competitor names."
+        }
+      ]
+    },
+    {
+      "id": "return_reason_or_barrier",
+      "label": "Stated return reason or barrier",
+      "codes": [
+        {
+          "code": "barrier_forgot_or_no_prompt",
+          "definition": "Forgot or had no reminder when need returned.",
+          "positive_example": "Didn't think of the app when AC failed again.",
+          "negative_example": "Quality complaint only.",
+          "do_not_infer": "Non-return without reason ≠ forgot."
+        },
+        {
+          "code": "barrier_trust_broken",
+          "definition": "Will not return due to trust/safety/quality break.",
+          "positive_example": "Never booking again after damage.",
+          "negative_example": "Mild inconvenience with stated intent to retry.",
+          "do_not_infer": "Requires explicit never-return / destroyed trust language. Do not apply because a positive user says they 'go to' UC, or from anger alone."
+        },
+        {
+          "code": "barrier_friction_rebook",
+          "definition": "Rebooking felt hard / confusing / time-consuming.",
+          "positive_example": "Easier to call the same local number.",
+          "negative_example": "Praise for easy booking on first use only.",
+          "do_not_infer": "First-booking friction ≠ rebook barrier unless tied to later need."
+        },
+        {
+          "code": "barrier_category_blind_spot",
+          "definition": "Did not know UC covered the next category needed.",
+          "positive_example": "Used UC for salon; got plumber from society.",
+          "negative_example": "Same-category repeat story.",
+          "do_not_infer": "Do not assume category unawareness."
+        },
+        {
+          "code": "driver_saved_pro_or_habit",
+          "definition": "Returned because of habit, saved pro, or good prior outcome (stated).",
+          "positive_example": "Rebooked the same pro from history.",
+          "negative_example": "Hypothetical 'I would return'.",
+          "do_not_infer": "Requires stated repeat habit or saved pro. Never apply to company disclosures that mention repeat customers as a KPI."
+        }
+      ]
+    },
+    {
+      "id": "outcome",
+      "label": "Outcome",
+      "codes": [
+        {
+          "code": "outcome_satisfied",
+          "definition": "States satisfaction with the service experience.",
+          "positive_example": "Job done well.",
+          "negative_example": "Neutral booking description.",
+          "do_not_infer": "5 stars alone may be weak; prefer text."
+        },
+        {
+          "code": "outcome_dissatisfied",
+          "definition": "States dissatisfaction.",
+          "positive_example": "Incomplete cleaning.",
+          "negative_example": "Feature request without dissatisfaction.",
+          "do_not_infer": "Sarcasm needs review."
+        },
+        {
+          "code": "outcome_mixed",
+          "definition": "Explicit mix of good and bad.",
+          "positive_example": "Pro was polite but late and rushed.",
+          "negative_example": "Single-valence rant.",
+          "do_not_infer": "Do not force mixed."
+        },
+        {
+          "code": "outcome_unresolved",
+          "definition": "Issue raised; resolution not stated.",
+          "positive_example": "Complaint filed; no update in post.",
+          "negative_example": "Closed with refund stated.",
+          "do_not_infer": "Do not assume refund/redo."
+        }
+      ]
+    },
+    {
+      "id": "evidence_polarity",
+      "label": "Evidence polarity / counterexample",
+      "codes": [
+        {
+          "code": "supports_theme",
+          "definition": "Excerpt supports a candidate theme under review.",
+          "positive_example": "Clear workaround statement for alt_local_pro theme.",
+          "negative_example": "Unrelated praise.",
+          "do_not_infer": "Assigned during synthesis, not blindly at import."
+        },
+        {
+          "code": "counterexample",
+          "definition": "Excerpt complicates or contradicts a candidate theme.",
+          "positive_example": "Says they always rebook in-app despite a local option.",
+          "negative_example": "Off-topic.",
+          "do_not_infer": "Absence of support ≠ counterexample."
+        },
+        {
+          "code": "insufficient",
+          "definition": "Too thin to support or contradict.",
+          "positive_example": "Ok.",
+          "negative_example": "Detailed journey narrative.",
+          "do_not_infer": "Default for rating-only items."
+        }
+      ]
+    }
+  ]
+}

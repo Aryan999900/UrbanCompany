@@ -1,0 +1,54 @@
+{
+  "version": "correction-examples-v1",
+  "wave": "wave1",
+  "finalized_at": "2026-12-10T18:45:00.000Z",
+  "note": "Three representative rejected/corrected AI outputs for the AI Evidence Log. Full trail remains in corrections.json (CORR-001…).",
+  "examples": [
+    {
+      "example_id": "EX-01",
+      "evidence_id": "EV-0014",
+      "source_class": "reddit",
+      "original_ai_codes": [
+        "barrier_trust_broken",
+        "driver_saved_pro_or_habit",
+        "outcome_satisfied"
+      ],
+      "corrected_codes": [
+        "driver_saved_pro_or_habit",
+        "outcome_satisfied"
+      ],
+      "original_excerpt_summary": "Positive multi-year UC user; go-to for home services; never faced issues; skilled professionals.",
+      "reason": "AI applied barrier_trust_broken to a clearly positive returner. Negated 'issues' language must not fire trust-break.",
+      "root_cause": "lexical false positive / prompt gap",
+      "linked_correction_id": "CORR-001"
+    },
+    {
+      "example_id": "EX-02",
+      "evidence_id": "EV-0008",
+      "source_class": "complaint_review",
+      "original_ai_codes": [
+        "outcome_satisfied"
+      ],
+      "corrected_codes": [
+        "outcome_dissatisfied"
+      ],
+      "original_excerpt_summary": "Promised 5 pros / 5.5 hours; only 3 arrived / ~8 hours; poorly cleaned; 'unacceptable and extremely disappointing'.",
+      "reason": "Polarity inversion — engine coded satisfaction on an explicit quality failure complaint.",
+      "root_cause": "polarity / 'quality' token leak",
+      "linked_correction_id": "CORR-008"
+    },
+    {
+      "example_id": "EX-03",
+      "evidence_id": "EV-0027",
+      "source_class": "company_disclosure",
+      "original_ai_codes": [
+        "driver_saved_pro_or_habit"
+      ],
+      "corrected_codes": [],
+      "original_excerpt_summary": "FY23 company disclosure: avg rating 4.82; repeat customers ~77% of NTV.",
+      "reason": "Company KPI language is business context, not a customer stating habit or saved-pro behaviour.",
+      "root_cause": "source-class / codebook boundary failure",
+      "linked_correction_id": "CORR-002"
+    }
+  ]
+}

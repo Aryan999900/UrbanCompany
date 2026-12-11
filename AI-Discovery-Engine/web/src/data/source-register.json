@@ -1,0 +1,136 @@
+[
+  {
+    "source_id": "SRC-APP-IOS",
+    "source_class": "app_review",
+    "platform": "Apple App Store — Urban Company",
+    "query_or_selection_rule": "Public UC iOS reviews; prefer text reviews in core categories; window per source-mix.md",
+    "date_window": "2023-01-01_to_collection_date",
+    "access_method": "other_permitted",
+    "permission_check": "pass",
+    "permission_notes": "Wave 2 balanced: App Store public reviews (IN preferred). | Wave 2 site corpus: Groq-coded only (0 items).",
+    "found": 0,
+    "screened": 0,
+    "included": 0,
+    "excluded": 0,
+    "exclusion_reasons": []
+  },
+  {
+    "source_id": "SRC-APP-ANDROID",
+    "source_class": "app_review",
+    "platform": "Google Play — Urban Company",
+    "query_or_selection_rule": "Public UC Android reviews with ≥20 chars of text; Wave 1 manual + Wave 2 bulk newest",
+    "date_window": "2023-01-01_to_collection_date",
+    "access_method": "other_permitted",
+    "permission_check": "pass",
+    "permission_notes": "Wave 2 balanced: capped Play bulk so other classes are comparable. | Wave 2 site corpus: Groq-coded only (174 items).",
+    "found": 174,
+    "screened": 174,
+    "included": 174,
+    "excluded": 0,
+    "exclusion_reasons": [
+      "EX-TOO-SHORT",
+      "EX-DUP-WAVE1"
+    ]
+  },
+  {
+    "source_id": "SRC-TRUSTPILOT",
+    "source_class": "complaint_review",
+    "platform": "Trustpilot",
+    "query_or_selection_rule": "Public UC / home-service related reviews and complaint narratives",
+    "date_window": "2023-01-01_to_collection_date",
+    "access_method": "other_permitted",
+    "permission_check": "pass",
+    "permission_notes": "Wave 2 balanced: Trustpilot public pages via WebFetch. | Wave 2 site corpus: Groq-coded only (67 items).",
+    "found": 67,
+    "screened": 67,
+    "included": 67,
+    "excluded": 0,
+    "exclusion_reasons": [
+      "EX-NON-INDIA",
+      "EX-INSTAHELP-PRIMARY",
+      "complaint_skew"
+    ]
+  },
+  {
+    "source_id": "SRC-COMPLAINT",
+    "source_class": "complaint_review",
+    "platform": "Public consumer complaint forums",
+    "query_or_selection_rule": "Public threads mentioning Urban Company or home-service booking issues in India",
+    "date_window": "2023-01-01_to_collection_date",
+    "access_method": "other_permitted",
+    "permission_check": "pass",
+    "permission_notes": "Wave 2 balanced: Mouthshut public review pages via browser. | Wave 2 site corpus: Groq-coded only (253 items).",
+    "found": 253,
+    "screened": 253,
+    "included": 253,
+    "excluded": 0,
+    "exclusion_reasons": []
+  },
+  {
+    "source_id": "SRC-REDDIT",
+    "source_class": "reddit",
+    "platform": "Reddit — India city / household communities",
+    "query_or_selection_rule": "Public posts/comments on home services, cleaners, AC, plumbers, salon-at-home, UC",
+    "date_window": "2023-01-01_to_collection_date",
+    "access_method": "other_permitted",
+    "permission_check": "pass",
+    "permission_notes": "Wave 2 balanced: public Reddit thread JSON via WebFetch. | Wave 2 site corpus: Groq-coded only (253 items).",
+    "found": 253,
+    "screened": 253,
+    "included": 253,
+    "excluded": 0,
+    "exclusion_reasons": [
+      "EX-PRO-ONLY",
+      "EX-OFFTOPIC",
+      "thin_one_liners"
+    ]
+  },
+  {
+    "source_id": "SRC-YOUTUBE",
+    "source_class": "youtube",
+    "platform": "YouTube comments",
+    "query_or_selection_rule": "Comments under India home-cleaning / AC service / salon-at-home videos",
+    "date_window": "2023-01-01_to_collection_date",
+    "access_method": "other_permitted",
+    "permission_check": "pass",
+    "permission_notes": "Wave 2 balanced: YouTube comments via Piped public API. | Wave 2 site corpus: Groq-coded only (253 items).",
+    "found": 253,
+    "screened": 253,
+    "included": 253,
+    "excluded": 0,
+    "exclusion_reasons": []
+  },
+  {
+    "source_id": "SRC-SOCIAL",
+    "source_class": "social",
+    "platform": "Public social (X/Twitter or similar)",
+    "query_or_selection_rule": "Public posts about booking home services in India / Urban Company",
+    "date_window": "2023-01-01_to_collection_date",
+    "access_method": "manual",
+    "permission_check": "exclude",
+    "permission_notes": "Wave 1: excluded — public collection without login wall not reliable | Wave 2 site corpus: Groq-coded only (0 items).",
+    "found": 0,
+    "screened": 0,
+    "included": 0,
+    "excluded": 0,
+    "exclusion_reasons": [
+      "EX-TOS",
+      "login_wall_or_unstable_public_access"
+    ]
+  },
+  {
+    "source_id": "SRC-EARNINGS",
+    "source_class": "company_disclosure",
+    "platform": "Urban Company public shareholder letters / earnings materials",
+    "query_or_selection_rule": "Public IR / filings mentioning retention, repeat, or customer cohorts",
+    "date_window": "2023-01-01_to_collection_date",
+    "access_method": "other_permitted",
+    "permission_check": "pass",
+    "permission_notes": "Business context only — never customer voice | Wave 2 site corpus: Groq-coded only (0 items).",
+    "found": 0,
+    "screened": 0,
+    "included": 0,
+    "excluded": 0,
+    "exclusion_reasons": []
+  }
+]

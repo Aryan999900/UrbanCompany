@@ -1,0 +1,657 @@
+{
+  "generated_at": "2026-12-10T18:22:53.643Z",
+  "wave": "wave1",
+  "synthesis_version": "synthesis-v1",
+  "codebook_version": "v1",
+  "reviewed_item_count": 28,
+  "excluded_ai_drafts": 0,
+  "rubric": {
+    "name": "Provisional Wave 1 opportunity rubric",
+    "note": "Scores are researcher judgment aids. Public-item volume is NOT market size or prevalence.",
+    "weights": {
+      "evidence_recurrence": 0.25,
+      "metric_link_plausibility": 0.3,
+      "user_importance": 0.25,
+      "researchability": 0.2
+    },
+    "scale": "1–5 per dimension; total = weighted sum (max 5)"
+  },
+  "themes": [
+    {
+      "theme_id": "TH-01",
+      "title": "Rebooking & schedule friction after a completed job",
+      "summary": "People describe reschedules, no-shows, long-term plan lock-in, and hard recovery paths that make the next booking feel costly.",
+      "primary_codes": [
+        "barrier_friction_rebook"
+      ],
+      "journey_moments": [
+        "booking",
+        "follow_up",
+        "repeat_decision"
+      ],
+      "evidence_ids": [
+        "EV-0001",
+        "EV-0002",
+        "EV-0003",
+        "EV-0004",
+        "EV-0006",
+        "EV-0009",
+        "EV-0019"
+      ],
+      "counterevidence_ids": [
+        "EV-0010",
+        "EV-0014",
+        "EV-0015",
+        "EV-0017",
+        "EV-0020"
+      ],
+      "counterevidence_note": "Several returners still describe UC as convenient/hassle-free — friction is not universal.",
+      "source_classes": [
+        "app_review",
+        "complaint_review",
+        "reddit"
+      ],
+      "public_item_count": 7,
+      "bias_banner": "Theme counts = public items with matching reviewed codes — not customer prevalence."
+    },
+    {
+      "theme_id": "TH-02",
+      "title": "Trust break → leave for a local / regular technician",
+      "summary": "After damage, unresolved repair, or feeling scammed, people say they will not return and prefer a local accountable pro.",
+      "primary_codes": [
+        "barrier_trust_broken",
+        "alt_local_pro"
+      ],
+      "journey_moments": [
+        "follow_up",
+        "repeat_decision",
+        "service_completion"
+      ],
+      "evidence_ids": [
+        "EV-0004",
+        "EV-0006",
+        "EV-0007",
+        "EV-0011",
+        "EV-0016",
+        "EV-0018",
+        "EV-0019"
+      ],
+      "counterevidence_ids": [
+        "EV-0010",
+        "EV-0014",
+        "EV-0015",
+        "EV-0017",
+        "EV-0020"
+      ],
+      "counterevidence_note": "Many accounts still report skilled/professional pros and multi-year use.",
+      "source_classes": [
+        "app_review",
+        "complaint_review",
+        "reddit"
+      ],
+      "public_item_count": 7,
+      "bias_banner": "Theme counts = public items with matching reviewed codes — not customer prevalence."
+    },
+    {
+      "theme_id": "TH-03",
+      "title": "Habit & saved-pro loops that pull people back",
+      "summary": "Returners describe UC as a default for multiple categories, or repeatedly booking the same trusted professional.",
+      "primary_codes": [
+        "driver_saved_pro_or_habit",
+        "outcome_satisfied"
+      ],
+      "journey_moments": [
+        "repeat_decision",
+        "service_completion"
+      ],
+      "evidence_ids": [
+        "EV-0010",
+        "EV-0014",
+        "EV-0015",
+        "EV-0017",
+        "EV-0019",
+        "EV-0020",
+        "EV-0021",
+        "EV-0022",
+        "EV-0030"
+      ],
+      "counterevidence_ids": [
+        "EV-0001",
+        "EV-0002",
+        "EV-0003",
+        "EV-0004",
+        "EV-0006"
+      ],
+      "counterevidence_note": "Habit can break after a single bad follow-up or plan friction episode.",
+      "source_classes": [
+        "complaint_review",
+        "reddit"
+      ],
+      "public_item_count": 9,
+      "bias_banner": "Theme counts = public items with matching reviewed codes — not customer prevalence."
+    },
+    {
+      "theme_id": "TH-04",
+      "title": "Price / renewal opacity after first use",
+      "summary": "Some customers who already used UC describe sharp renewal or add-on price jumps that change willingness to continue.",
+      "primary_codes": [
+        "expect_fair_price_transparency"
+      ],
+      "journey_moments": [
+        "repeat_decision",
+        "booking"
+      ],
+      "evidence_ids": [
+        "EV-0001"
+      ],
+      "counterevidence_ids": [],
+      "counterevidence_note": "Thin theme — only a few explicit public items in Wave 1. Counterevidence not found in Wave 1 customer-voice pool.",
+      "source_classes": [
+        "app_review"
+      ],
+      "public_item_count": 1,
+      "bias_banner": "Theme counts = public items with matching reviewed codes — not customer prevalence."
+    },
+    {
+      "theme_id": "TH-05",
+      "title": "Unresolved post-job support loops",
+      "summary": "After something goes wrong, people describe chatbot walls, closed tickets, or refunds that never land — then decide not to return.",
+      "primary_codes": [
+        "outcome_unresolved",
+        "barrier_trust_broken"
+      ],
+      "journey_moments": [
+        "follow_up",
+        "repeat_decision"
+      ],
+      "evidence_ids": [
+        "EV-0002",
+        "EV-0003",
+        "EV-0004",
+        "EV-0006",
+        "EV-0007",
+        "EV-0009",
+        "EV-0011",
+        "EV-0018",
+        "EV-0019"
+      ],
+      "counterevidence_ids": [
+        "EV-0010",
+        "EV-0014",
+        "EV-0015",
+        "EV-0017",
+        "EV-0020"
+      ],
+      "counterevidence_note": "Positive service-completion stories exist; unresolved support is concentrated in complaint-heavy sources.",
+      "source_classes": [
+        "app_review",
+        "complaint_review",
+        "reddit"
+      ],
+      "public_item_count": 9,
+      "bias_banner": "Theme counts = public items with matching reviewed codes — not customer prevalence."
+    }
+  ],
+  "opportunities": [
+    {
+      "opportunity_id": "OPP-02",
+      "title": "Restore accountability after a broken job so local exit is not the default",
+      "customer_need_or_tension": "When quality/trust breaks, people want a responsible fix. If support fails, they exit to a neighbour/local technician who ‘holds accountability’.",
+      "journey_context": "Follow-up after damage or failed repair → explicit non-return.",
+      "workaround": "Regular local technician, society electrician/plumber, uninstalling the app.",
+      "evidence_footprint": {
+        "public_item_count": 7,
+        "source_classes": [
+          "app_review",
+          "complaint_review",
+          "reddit"
+        ],
+        "date_range": {
+          "min": "2024-05-10",
+          "max": "2026-12-02"
+        },
+        "evidence_ids": [
+          "EV-0004",
+          "EV-0006",
+          "EV-0007",
+          "EV-0011",
+          "EV-0016",
+          "EV-0018",
+          "EV-0019"
+        ]
+      },
+      "segment_clues": {
+        "categories": [
+          "home_cleaning",
+          "ac_appliance",
+          "electrician"
+        ],
+        "cities": [
+          "Bengaluru"
+        ],
+        "households": [],
+        "caveat": "City clues are sparse — do not generalize by city."
+      },
+      "return_relationship": {
+        "stated_repeat_ids": [],
+        "stated_non_return_ids": [
+          "EV-0004",
+          "EV-0006",
+          "EV-0007",
+          "EV-0011",
+          "EV-0018",
+          "EV-0019"
+        ],
+        "unknown_or_not_stated_count": 1,
+        "note": "90-day window is usually not stated — treat stated repeat/non-return as self-report only."
+      },
+      "counterevidence": {
+        "evidence_ids": [
+          "EV-0010",
+          "EV-0014",
+          "EV-0015",
+          "EV-0017",
+          "EV-0020",
+          "EV-0022"
+        ],
+        "note": "Many public items still praise professional service — do not treat all UC jobs as trust failures."
+      },
+      "bias_and_confidence": [
+        "Public posts are self-selected and often over-represent strong negative (or promotional) experiences.",
+        "Customers who never return and never post are invisible here — repeat status stays unknown unless stated.",
+        "Counts are analyzed public items, not Urban Company customers or 90-day repeat rates.",
+        "Company disclosures are business context only and are excluded from customer-opportunity footprints.",
+        "Multiple public items support the tension; still not causal proof for 90-day repeat.",
+        "Many public items still praise professional service — do not treat all UC jobs as trust failures."
+      ],
+      "research_implication": "Ask non-returners what ‘accountability’ meant and whether any post-job proof, warranty path, or named owner would have changed the next booking.",
+      "linked_theme_ids": [
+        "TH-02",
+        "TH-05"
+      ],
+      "rubric_scores": {
+        "evidence_recurrence": 4,
+        "metric_link_plausibility": 5,
+        "user_importance": 5,
+        "researchability": 4,
+        "total": 4.55
+      },
+      "priority_rank": 1
+    },
+    {
+      "opportunity_id": "OPP-01",
+      "title": "Make the next need feel continuous after a completed booking",
+      "customer_need_or_tension": "After a job (or failed plan), people need a clear, low-friction path for the next related need — without opaque reschedules or feeling trapped in a package.",
+      "journey_context": "Shows up at booking recovery, follow-up, and the later repeat decision.",
+      "workaround": "Cancel and wait for refunds; switch to another app; stop chasing the platform; call a local person.",
+      "evidence_footprint": {
+        "public_item_count": 7,
+        "source_classes": [
+          "app_review",
+          "complaint_review",
+          "reddit"
+        ],
+        "date_range": {
+          "min": "2024-08-15",
+          "max": "2026-12-04"
+        },
+        "evidence_ids": [
+          "EV-0001",
+          "EV-0002",
+          "EV-0003",
+          "EV-0004",
+          "EV-0006",
+          "EV-0009",
+          "EV-0019"
+        ]
+      },
+      "segment_clues": {
+        "categories": [
+          "home_cleaning"
+        ],
+        "cities": [
+          "Bengaluru"
+        ],
+        "households": [],
+        "caveat": "City clues are sparse — do not generalize by city."
+      },
+      "return_relationship": {
+        "stated_repeat_ids": [
+          "EV-0001",
+          "EV-0003"
+        ],
+        "stated_non_return_ids": [
+          "EV-0004",
+          "EV-0006",
+          "EV-0019"
+        ],
+        "unknown_or_not_stated_count": 2,
+        "note": "90-day window is usually not stated — treat stated repeat/non-return as self-report only."
+      },
+      "counterevidence": {
+        "evidence_ids": [
+          "EV-0014",
+          "EV-0015",
+          "EV-0017",
+          "EV-0021",
+          "EV-0030"
+        ],
+        "note": "Habitual returners still find UC convenient — opportunity is strongest where recovery failed."
+      },
+      "bias_and_confidence": [
+        "Public posts are self-selected and often over-represent strong negative (or promotional) experiences.",
+        "Customers who never return and never post are invisible here — repeat status stays unknown unless stated.",
+        "Counts are analyzed public items, not Urban Company customers or 90-day repeat rates.",
+        "Company disclosures are business context only and are excluded from customer-opportunity footprints.",
+        "Multiple public items support the tension; still not causal proof for 90-day repeat.",
+        "Habitual returners still find UC convenient — opportunity is strongest where recovery failed."
+      ],
+      "research_implication": "Interview returners vs non-returners about what happened in the 1–2 weeks after completion and at the next household need. Map product surfaces that could reconnect without coupons.",
+      "linked_theme_ids": [
+        "TH-01"
+      ],
+      "rubric_scores": {
+        "evidence_recurrence": 4,
+        "metric_link_plausibility": 5,
+        "user_importance": 4,
+        "researchability": 5,
+        "total": 4.5
+      },
+      "priority_rank": 2
+    },
+    {
+      "opportunity_id": "OPP-05",
+      "title": "Close the loop after complaints so silence does not equal churn",
+      "customer_need_or_tension": "When something goes wrong, people need a visible resolution path. Unresolved loops coincide with stated non-return.",
+      "journey_context": "Follow-up / complaint after service completion.",
+      "workaround": "Public complaint posts; repeated bookings to ‘fix the fix’; exit.",
+      "evidence_footprint": {
+        "public_item_count": 4,
+        "source_classes": [
+          "app_review",
+          "complaint_review"
+        ],
+        "date_range": {
+          "min": "2024-09-07",
+          "max": "2026-12-04"
+        },
+        "evidence_ids": [
+          "EV-0002",
+          "EV-0003",
+          "EV-0009",
+          "EV-0011"
+        ]
+      },
+      "segment_clues": {
+        "categories": [
+          "home_cleaning",
+          "ac_appliance"
+        ],
+        "cities": [],
+        "households": [],
+        "caveat": "Segment labels only where explicitly stated in excerpts."
+      },
+      "return_relationship": {
+        "stated_repeat_ids": [
+          "EV-0003"
+        ],
+        "stated_non_return_ids": [
+          "EV-0011"
+        ],
+        "unknown_or_not_stated_count": 2,
+        "note": "90-day window is usually not stated — treat stated repeat/non-return as self-report only."
+      },
+      "counterevidence": {
+        "evidence_ids": [
+          "EV-0010",
+          "EV-0014",
+          "EV-0015",
+          "EV-0017",
+          "EV-0019",
+          "EV-0020"
+        ],
+        "note": "Complaint forums over-represent unresolved cases; balance with satisfied completion stories."
+      },
+      "bias_and_confidence": [
+        "Public posts are self-selected and often over-represent strong negative (or promotional) experiences.",
+        "Customers who never return and never post are invisible here — repeat status stays unknown unless stated.",
+        "Counts are analyzed public items, not Urban Company customers or 90-day repeat rates.",
+        "Company disclosures are business context only and are excluded from customer-opportunity footprints.",
+        "Multiple public items support the tension; still not causal proof for 90-day repeat.",
+        "Complaint forums over-represent unresolved cases; balance with satisfied completion stories."
+      ],
+      "research_implication": "Probe what ‘resolved’ means to customers post-job, and which signals (owner, timeline, proof) would make them willing to book again within 90 days.",
+      "linked_theme_ids": [
+        "TH-05"
+      ],
+      "rubric_scores": {
+        "evidence_recurrence": 3,
+        "metric_link_plausibility": 4,
+        "user_importance": 5,
+        "researchability": 4,
+        "total": 4
+      },
+      "priority_rank": 3
+    },
+    {
+      "opportunity_id": "OPP-03",
+      "title": "Amplify saved-pro / multi-category habit without inventing need",
+      "customer_need_or_tension": "Returners already use UC as a default or rebook the same pro. The tension is helping the next household need land in-app when habit is fragile.",
+      "journey_context": "Repeat decision and cross-category use among stated returners.",
+      "workaround": "Some still keep a local option in parallel; habit is not exclusive.",
+      "evidence_footprint": {
+        "public_item_count": 5,
+        "source_classes": [
+          "reddit"
+        ],
+        "date_range": {
+          "min": "2024-05-10",
+          "max": "2024-07-09"
+        },
+        "evidence_ids": [
+          "EV-0014",
+          "EV-0015",
+          "EV-0017",
+          "EV-0021",
+          "EV-0030"
+        ]
+      },
+      "segment_clues": {
+        "categories": [
+          "plumbing",
+          "salon",
+          "home_cleaning"
+        ],
+        "cities": [
+          "Bengaluru",
+          "Navi Mumbai"
+        ],
+        "households": [],
+        "caveat": "City clues are sparse — do not generalize by city."
+      },
+      "return_relationship": {
+        "stated_repeat_ids": [
+          "EV-0014",
+          "EV-0015",
+          "EV-0017",
+          "EV-0021",
+          "EV-0030"
+        ],
+        "stated_non_return_ids": [],
+        "unknown_or_not_stated_count": 0,
+        "note": "90-day window is usually not stated — treat stated repeat/non-return as self-report only."
+      },
+      "counterevidence": {
+        "evidence_ids": [
+          "EV-0001",
+          "EV-0002",
+          "EV-0003",
+          "EV-0004",
+          "EV-0006",
+          "EV-0007"
+        ],
+        "note": "Habit collapses after trust or plan friction — designs must not over-nudge."
+      },
+      "bias_and_confidence": [
+        "Public posts are self-selected and often over-represent strong negative (or promotional) experiences.",
+        "Customers who never return and never post are invisible here — repeat status stays unknown unless stated.",
+        "Counts are analyzed public items, not Urban Company customers or 90-day repeat rates.",
+        "Company disclosures are business context only and are excluded from customer-opportunity footprints.",
+        "Multiple public items support the tension; still not causal proof for 90-day repeat.",
+        "Habit collapses after trust or plan friction — designs must not over-nudge."
+      ],
+      "research_implication": "With returners, document how they remember the pro/category next time. Test whether post-job artifacts (checklist, pro memory) increase next-need consideration without pushing unneeded services.",
+      "linked_theme_ids": [
+        "TH-03"
+      ],
+      "rubric_scores": {
+        "evidence_recurrence": 4,
+        "metric_link_plausibility": 4,
+        "user_importance": 3,
+        "researchability": 5,
+        "total": 3.95
+      },
+      "priority_rank": 4
+    },
+    {
+      "opportunity_id": "OPP-04",
+      "title": "Clarify price continuity between first job and the next booking",
+      "customer_need_or_tension": "Customers who already tried UC can feel betrayed by opaque renewal or add-on jumps when they attempt to continue.",
+      "journey_context": "Repeat/renew decision after an initial cleaning subscription or booking.",
+      "workaround": "Refuse renew; compare to local pricing; churn narrative online.",
+      "evidence_footprint": {
+        "public_item_count": 1,
+        "source_classes": [
+          "app_review"
+        ],
+        "date_range": {
+          "min": "2025-01-27",
+          "max": "2025-01-27"
+        },
+        "evidence_ids": [
+          "EV-0001"
+        ]
+      },
+      "segment_clues": {
+        "categories": [
+          "home_cleaning"
+        ],
+        "cities": [],
+        "households": [],
+        "caveat": "Segment labels only where explicitly stated in excerpts."
+      },
+      "return_relationship": {
+        "stated_repeat_ids": [
+          "EV-0001"
+        ],
+        "stated_non_return_ids": [],
+        "unknown_or_not_stated_count": 0,
+        "note": "90-day window is usually not stated — treat stated repeat/non-return as self-report only."
+      },
+      "counterevidence": {
+        "evidence_ids": [],
+        "note": "No direct counterevidence items matched in Wave 1 — absence is not proof of unanimity."
+      },
+      "bias_and_confidence": [
+        "Public posts are self-selected and often over-represent strong negative (or promotional) experiences.",
+        "Customers who never return and never post are invisible here — repeat status stays unknown unless stated.",
+        "Counts are analyzed public items, not Urban Company customers or 90-day repeat rates.",
+        "Company disclosures are business context only and are excluded from customer-opportunity footprints.",
+        "Low public-item footprint — keep as research hypothesis only.",
+        "Thin Wave 1 footprint — treat as hypothesis, not a ranked ‘big’ theme by volume."
+      ],
+      "research_implication": "In interviews, separate ‘too expensive vs local’ from ‘price changed after I became a customer’. Do not propose discounts as the solution.",
+      "linked_theme_ids": [
+        "TH-04"
+      ],
+      "rubric_scores": {
+        "evidence_recurrence": 2,
+        "metric_link_plausibility": 3,
+        "user_importance": 4,
+        "researchability": 4,
+        "total": 3.2
+      },
+      "priority_rank": 5
+    }
+  ],
+  "brief": {
+    "generated_at": "2026-12-10T18:22:53.643Z",
+    "wave": "wave1",
+    "codebook_version": "v1",
+    "synthesis_version": "synthesis-v1",
+    "headline": "Wave 1 public items surface provisional 90-day repeat hypotheses around post-job continuity, trust recovery, and fragile habit — not coupons. Counts are public items only.",
+    "slide_ready_bullets": [
+      "OPP-02: Restore accountability after a broken job so local exit is not the default (7 public items, not customers; rank 1)",
+      "OPP-01: Make the next need feel continuous after a completed booking (7 public items, not customers; rank 2)",
+      "OPP-05: Close the loop after complaints so silence does not equal churn (4 public items, not customers; rank 3)",
+      "OPP-03: Amplify saved-pro / multi-category habit without inventing need (5 public items, not customers; rank 4)",
+      "OPP-04: Clarify price continuity between first job and the next booking (1 public items, not customers; rank 5)"
+    ],
+    "shortlist": [
+      {
+        "opportunity_id": "OPP-02",
+        "title": "Restore accountability after a broken job so local exit is not the default",
+        "why_it_matters": "When quality/trust breaks, people want a responsible fix. If support fails, they exit to a neighbour/local technician who ‘holds accountability’.",
+        "public_item_count": 7,
+        "research_implication": "Ask non-returners what ‘accountability’ meant and whether any post-job proof, warranty path, or named owner would have changed the next booking."
+      },
+      {
+        "opportunity_id": "OPP-01",
+        "title": "Make the next need feel continuous after a completed booking",
+        "why_it_matters": "After a job (or failed plan), people need a clear, low-friction path for the next related need — without opaque reschedules or feeling trapped in a package.",
+        "public_item_count": 7,
+        "research_implication": "Interview returners vs non-returners about what happened in the 1–2 weeks after completion and at the next household need. Map product surfaces that could reconnect without coupons."
+      },
+      {
+        "opportunity_id": "OPP-05",
+        "title": "Close the loop after complaints so silence does not equal churn",
+        "why_it_matters": "When something goes wrong, people need a visible resolution path. Unresolved loops coincide with stated non-return.",
+        "public_item_count": 4,
+        "research_implication": "Probe what ‘resolved’ means to customers post-job, and which signals (owner, timeline, proof) would make them willing to book again within 90 days."
+      },
+      {
+        "opportunity_id": "OPP-03",
+        "title": "Amplify saved-pro / multi-category habit without inventing need",
+        "why_it_matters": "Returners already use UC as a default or rebook the same pro. The tension is helping the next household need land in-app when habit is fragile.",
+        "public_item_count": 5,
+        "research_implication": "With returners, document how they remember the pro/category next time. Test whether post-job artifacts (checklist, pro memory) increase next-need consideration without pushing unneeded services."
+      },
+      {
+        "opportunity_id": "OPP-04",
+        "title": "Clarify price continuity between first job and the next booking",
+        "why_it_matters": "Customers who already tried UC can feel betrayed by opaque renewal or add-on jumps when they attempt to continue.",
+        "public_item_count": 1,
+        "research_implication": "In interviews, separate ‘too expensive vs local’ from ‘price changed after I became a customer’. Do not propose discounts as the solution."
+      }
+    ],
+    "interview_gap_questions": [
+      "What did you expect in the hours/days after the professional left?",
+      "When the next home need appeared, what did you do first — and why that channel?",
+      "If you did not book UC again, was it active rejection, forgetting, or a better local option?",
+      "What would ‘accountability’ after a bad job look like without a discount?",
+      "How do you remember a good pro or service category for next time?",
+      "Did price feel different on the second booking or renewal versus the first?"
+    ],
+    "metric_handoff_notes": [
+      "Decompose 90-day repeat into: next-need recognition → channel choice → successful rebook → completion.",
+      "Product can influence customer-side memory, proof, recovery, and cross-category consideration — not professional earnings or coupons.",
+      "Public non-return statements ≠ official non-repeat within 90 days."
+    ],
+    "limitations": [
+      "Public posts are self-selected and often over-represent strong negative (or promotional) experiences.",
+      "Customers who never return and never post are invisible here — repeat status stays unknown unless stated.",
+      "Counts are analyzed public items, not Urban Company customers or 90-day repeat rates.",
+      "Company disclosures are business context only and are excluded from customer-opportunity footprints.",
+      "Synthesis used only reviewed/corrected customer-voice items.",
+      "Opportunity ranking is provisional; volume ≠ impact.",
+      "No customer-level 90-day repeat rates or prevalence claims are supported by this corpus.",
+      "Golden-set agreement (n≈20) is a quality audit sample, not a reliability guarantee."
+    ]
+  },
+  "global_bias_banners": [
+    "Public posts are self-selected and often over-represent strong negative (or promotional) experiences.",
+    "Customers who never return and never post are invisible here — repeat status stays unknown unless stated.",
+    "Counts are analyzed public items, not Urban Company customers or 90-day repeat rates.",
+    "Company disclosures are business context only and are excluded from customer-opportunity footprints."
+  ]
+}

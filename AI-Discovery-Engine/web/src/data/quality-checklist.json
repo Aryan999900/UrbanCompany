@@ -1,0 +1,67 @@
+{
+  "version": "quality-checklist-v1",
+  "wave": "wave1",
+  "signed_off_at": "2026-12-10T18:45:00.000Z",
+  "signed_off_by": "researcher (Phase 6)",
+  "items": [
+    {
+      "id": "Q-provenance",
+      "label": "Every included item has evidence_id, source_id, locator, collected_at, access_method",
+      "status": "pass",
+      "notes": "Home overview + store seed audit; Wave 1 n=30 all have provenance fields."
+    },
+    {
+      "id": "Q-context",
+      "label": "Excerpts retain enough context; paraphrase/translation flagged",
+      "status": "pass",
+      "notes": "excerpt_is_translation_or_paraphrase used where applicable; creator/company items labeled in excerpt."
+    },
+    {
+      "id": "Q-codes",
+      "label": "Codes come from codebook; unknown remains first-class",
+      "status": "pass",
+      "notes": "Codebook v1; city/household/discovery unknowns audited in Phase 4."
+    },
+    {
+      "id": "Q-unsupported",
+      "label": "Unsupported claims removed from opportunity brief",
+      "status": "pass",
+      "notes": "Brief uses public-item counts only; no customer-level 90-day rates; limitations listed; polarity false positives corrected before re-synthesis."
+    },
+    {
+      "id": "Q-dupes",
+      "label": "Duplicates flagged / dispositioned",
+      "status": "pass",
+      "notes": "No pending duplicate merges in Wave 1; disposition field supported."
+    },
+    {
+      "id": "Q-unknowns",
+      "label": "Unknowns not inferred into demographics or repeat rates",
+      "status": "pass",
+      "notes": "Golden-set EV-0010 documents unknown vs not_stated convention."
+    },
+    {
+      "id": "Q-bias",
+      "label": "Bias banners present on themes/opportunities; source mix logged",
+      "status": "pass",
+      "notes": "Coverage page + synthesis bias notes; complaint over-representation called out."
+    },
+    {
+      "id": "Q-golden",
+      "label": "~20-item golden set with agreement numerators/denominators",
+      "status": "pass",
+      "notes": "See golden-set.json + agreement report; n=20 stratified."
+    },
+    {
+      "id": "Q-corrections",
+      "label": "2–3 rejected/corrected AI examples finalized",
+      "status": "pass",
+      "notes": "correction-examples-pack.json EX-01…EX-03."
+    }
+  ],
+  "open_risks": [
+    "heuristic_v1 still under/over-codes without LLM keys — treat agreement rates as audit, not model SLA.",
+    "Silent non-returners remain invisible in public corpus.",
+    "Thin cells (e.g. price continuity OPP-04) stay provisional."
+  ]
+}

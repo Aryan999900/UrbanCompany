@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://urbancompany.local/schemas/source.schema.json",
+  "title": "SourceRegisterEntry",
+  "type": "object",
+  "required": [
+    "source_id",
+    "source_class",
+    "platform",
+    "query_or_selection_rule",
+    "date_window",
+    "access_method",
+    "permission_check",
+    "found",
+    "screened",
+    "included",
+    "excluded"
+  ],
+  "properties": {
+    "source_id": { "type": "string", "pattern": "^SRC-" },
+    "source_class": {
+      "type": "string",
+      "enum": [
+        "app_review",
+        "complaint_review",
+        "reddit",
+        "social",
+        "youtube",
+        "company_disclosure",
+        "other"
+      ]
+    },
+    "platform": { "type": "string" },
+    "query_or_selection_rule": { "type": "string" },
+    "date_window": { "type": "string" },
+    "access_method": {
+      "type": "string",
+      "enum": ["manual", "official_api", "permitted_export", "other_permitted"]
+    },
+    "permission_check": {
+      "type": "string",
+      "enum": ["pass", "exclude", "conditional"]
+    },
+    "permission_notes": { "type": "string" },
+    "found": { "type": "integer", "minimum": 0 },
+    "screened": { "type": "integer", "minimum": 0 },
+    "included": { "type": "integer", "minimum": 0 },
+    "excluded": { "type": "integer", "minimum": 0 },
+    "exclusion_reasons": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "additionalProperties": false
+}

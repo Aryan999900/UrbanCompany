@@ -1,0 +1,202 @@
+[
+  {
+    "correction_id": "CORR-001",
+    "evidence_id": "EV-0014",
+    "corrected_at": "2026-12-10T18:05:19.495Z",
+    "action": "correct",
+    "original_ai_output": "{\"schema_version\":\"coding-output-v1\",\"prompt_version\":\"coding-prompt-v1\",\"codebook_version\":\"v0\",\"provider\":\"heuristic\",\"model\":\"heuristic_v1\",\"coded_at\":\"2026-12-10T17:56:01.717Z\",\"draft\":{\"evidence_id\":\"EV-0014\",\"observed_statement\":\"I think urban company is one the most useful start ups in service industry. Its my go to for any home related work from the smallest service like fixing a leaking tap to repainting complete home. I have never faced any issues till date, the people who come are extremely professional and most of the time very skilled at\",\"interpretation\":\"Heuristic draft suggests codes [barrier_trust_broken, driver_saved_pro_or_habit, outcome_satisfied] from explicit lexical cues only; not a validated finding.\",\"journey_moment\":\"repeat_decision\",\"codes\":[\"barrier_trust_broken\",\"driver_saved_pro_or_habit\",\"outcome_satisfied\"],\"sentiment\":\"positive\",\"booking_or_repeat_status\":\"stated_repeat\",\"service_category\":\"plumbing\",\"city\":\"Bengaluru\",\"household_context\":\"unknown\",\"discovery_channel\":\"unknown\",\"confidence_notes\":\"heuristic_v1 offline coder — replace with LLM when API keys are set\",\"refused_inferences\":[\"city:not_in_excerpt\"]},\"raw_text\":\"{\\\"evidence_id\\\":\\\"EV-0014\\\",\\\"observed_statement\\\":\\\"I think urban company is one the most useful start ups in service industry. Its my go to for any home related work from the smallest service like fixing a leaking tap to repainting complete home. I have never faced any issues till date, the people who come are extremely professional and most of the time very skilled at\\\",\\\"interpretation\\\":\\\"Heuristic draft suggests codes [barrier_trust_broken, driver_saved_pro_or_habit, outcome_satisfied] from explicit lexical cues only; not a validated finding.\\\",\\\"journey_moment\\\":\\\"repeat_decision\\\",\\\"codes\\\":[\\\"barrier_trust_broken\\\",\\\"driver_saved_pro_or_habit\\\",\\\"outcome_satisfied\\\"],\\\"sentiment\\\":\\\"positive\\\",\\\"booking_or_repeat_status\\\":\\\"stated_repeat\\\",\\\"service_category\\\":\\\"plumbing\\\",\\\"city\\\":\\\"Bengaluru\\\",\\\"household_context\\\":\\\"unknown\\\",\\\"discovery_channel\\\":\\\"unknown\\\",\\\"confidence_notes\\\":\\\"heuristic_v1 offline coder — replace with LLM when API keys are set\\\",\\\"refused_inferences\\\":[\\\"city:not_in_excerpt\\\"]}\",\"guard_notes\":[]}",
+    "original_codes": [
+      "barrier_trust_broken",
+      "driver_saved_pro_or_habit",
+      "outcome_satisfied"
+    ],
+    "corrected_codes": [
+      "driver_saved_pro_or_habit",
+      "outcome_satisfied"
+    ],
+    "original_journey_moment": "repeat_decision",
+    "corrected_journey_moment": "repeat_decision",
+    "original_repeat_status": "stated_repeat",
+    "corrected_repeat_status": "stated_repeat",
+    "reason": "AI/heuristic wrongly applied barrier_trust_broken to a positive multi-year UC user. Removed trust barrier; kept habit/satisfaction codes only.",
+    "reviewer_notes": "Codebook v1: barrier_trust_broken requires explicit never-return/trust-break language."
+  },
+  {
+    "correction_id": "CORR-002",
+    "evidence_id": "EV-0027",
+    "corrected_at": "2026-12-10T18:05:19.505Z",
+    "action": "correct",
+    "original_ai_output": "{\"schema_version\":\"coding-output-v1\",\"prompt_version\":\"coding-prompt-v1\",\"codebook_version\":\"v0\",\"provider\":\"heuristic\",\"model\":\"heuristic_v1\",\"coded_at\":\"2026-12-10T17:56:01.774Z\",\"draft\":{\"evidence_id\":\"EV-0027\",\"observed_statement\":\"COMPANY DISCLOSURE: In FY23, customers on average rated services at 4.82/5.0. Repeat customers (acquired in years prior to FY23) contributed ~77% of the Net Transaction Value of the platform during FY23. We expect this number to surpass 90% in the coming years.\",\"interpretation\":\"Heuristic draft suggests codes [driver_saved_pro_or_habit] from explicit lexical cues only; not a validated finding.\",\"journey_moment\":\"other\",\"codes\":[\"driver_saved_pro_or_habit\"],\"sentiment\":null,\"booking_or_repeat_status\":\"unknown\",\"service_category\":\"unknown\",\"city\":\"unknown\",\"household_context\":\"unknown\",\"discovery_channel\":\"unknown\",\"confidence_notes\":\"heuristic_v1 offline coder — replace with LLM when API keys are set\",\"refused_inferences\":[\"city:not_in_excerpt\"]},\"raw_text\":\"{\\\"evidence_id\\\":\\\"EV-0027\\\",\\\"observed_statement\\\":\\\"COMPANY DISCLOSURE: In FY23, customers on average rated services at 4.82/5.0. Repeat customers (acquired in years prior to FY23) contributed ~77% of the Net Transaction Value of the platform during FY23. We expect this number to surpass 90% in the coming years.\\\",\\\"interpretation\\\":\\\"Heuristic draft suggests codes [driver_saved_pro_or_habit] from explicit lexical cues only; not a validated finding.\\\",\\\"journey_moment\\\":\\\"other\\\",\\\"codes\\\":[\\\"driver_saved_pro_or_habit\\\"],\\\"sentiment\\\":null,\\\"booking_or_repeat_status\\\":\\\"unknown\\\",\\\"service_category\\\":\\\"unknown\\\",\\\"city\\\":\\\"unknown\\\",\\\"household_context\\\":\\\"unknown\\\",\\\"discovery_channel\\\":\\\"unknown\\\",\\\"confidence_notes\\\":\\\"heuristic_v1 offline coder — replace with LLM when API keys are set\\\",\\\"refused_inferences\\\":[\\\"city:not_in_excerpt\\\"]}\",\"guard_notes\":[]}",
+    "original_codes": [
+      "driver_saved_pro_or_habit"
+    ],
+    "corrected_codes": [],
+    "original_journey_moment": "other",
+    "corrected_journey_moment": "other",
+    "original_repeat_status": "unknown",
+    "corrected_repeat_status": "unknown",
+    "reason": "Company disclosure about repeat-customer NTV share is business context, not a customer stating habit. Removed driver_saved_pro_or_habit.",
+    "reviewer_notes": "Codebook v1: never code company KPI language as customer return drivers."
+  },
+  {
+    "correction_id": "CORR-003",
+    "evidence_id": "EV-0001",
+    "corrected_at": "2026-12-10T18:05:19.512Z",
+    "action": "correct",
+    "original_ai_output": "{\"schema_version\":\"coding-output-v1\",\"prompt_version\":\"coding-prompt-v1\",\"codebook_version\":\"v0\",\"provider\":\"heuristic\",\"model\":\"heuristic_v1\",\"coded_at\":\"2026-12-10T17:56:01.669Z\",\"draft\":{\"evidence_id\":\"EV-0001\",\"observed_statement\":\"The cleaning subscriptions were fairly priced which was the highlight of UC when compared to any other cleaning services and I booked a subscription but after the first time, they'll know that the customer would book again hence increased the price by almost 1500 when trying to renew the same plan. This is not I had ex\",\"interpretation\":\"Heuristic draft found no strong codebook cues; left mostly unknown.\",\"journey_moment\":\"repeat_decision\",\"codes\":[],\"sentiment\":\"negative\",\"booking_or_repeat_status\":\"stated_repeat\",\"service_category\":\"home_cleaning\",\"city\":\"unknown\",\"household_context\":\"unknown\",\"discovery_channel\":\"unknown\",\"confidence_notes\":\"heuristic_v1 offline coder — replace with LLM when API keys are set\",\"refused_inferences\":[\"city:not_in_excerpt\"]},\"raw_text\":\"{\\\"evidence_id\\\":\\\"EV-0001\\\",\\\"observed_statement\\\":\\\"The cleaning subscriptions were fairly priced which was the highlight of UC when compared to any other cleaning services and I booked a subscription but after the first time, they'll know that the customer would book again hence increased the price by almost 1500 when trying to renew the same plan. This is not I had ex\\\",\\\"interpretation\\\":\\\"Heuristic draft found no strong codebook cues; left mostly unknown.\\\",\\\"journey_moment\\\":\\\"repeat_decision\\\",\\\"codes\\\":[],\\\"sentiment\\\":\\\"negative\\\",\\\"booking_or_repeat_status\\\":\\\"stated_repeat\\\",\\\"service_category\\\":\\\"home_cleaning\\\",\\\"city\\\":\\\"unknown\\\",\\\"household_context\\\":\\\"unknown\\\",\\\"discovery_channel\\\":\\\"unknown\\\",\\\"confidence_notes\\\":\\\"heuristic_v1 offline coder — replace with LLM when API keys are set\\\",\\\"refused_inferences\\\":[\\\"city:not_in_excerpt\\\"]}\",\"guard_notes\":[]}",
+    "original_codes": [],
+    "corrected_codes": [
+      "expect_fair_price_transparency",
+      "barrier_friction_rebook",
+      "outcome_dissatisfied"
+    ],
+    "original_journey_moment": "repeat_decision",
+    "corrected_journey_moment": "repeat_decision",
+    "original_repeat_status": "stated_repeat",
+    "corrected_repeat_status": "stated_repeat",
+    "reason": "Heuristic left codes empty despite clear renewal-price jump after first subscription. Added price transparency + friction codes grounded in excerpt.",
+    "reviewer_notes": "Author implies prior booking and attempted renew — stated_repeat retained; not 90-day proof."
+  },
+  {
+    "correction_id": "CORR-004",
+    "evidence_id": "EV-0029",
+    "corrected_at": "2026-12-10T18:05:19.521Z",
+    "action": "correct",
+    "original_ai_output": "{\"schema_version\":\"coding-output-v1\",\"prompt_version\":\"coding-prompt-v1\",\"codebook_version\":\"v0\",\"provider\":\"heuristic\",\"model\":\"heuristic_v1\",\"coded_at\":\"2026-12-10T17:56:01.784Z\",\"draft\":{\"evidence_id\":\"EV-0029\",\"observed_statement\":\"Public App Store / Play aggregate context recorded during Wave 1: company disclosures and third-party summaries cite ~4.7–4.8 app-store rating across large volumes, while complaint sites over-represent unresolved failures. This item is a coverage note for bias handling, not a single-customer journey.\",\"interpretation\":\"Heuristic draft suggests codes [outcome_unresolved] from explicit lexical cues only; not a validated finding.\",\"journey_moment\":\"other\",\"codes\":[\"outcome_unresolved\"],\"sentiment\":\"unknown\",\"booking_or_repeat_status\":\"unknown\",\"service_category\":\"unknown\",\"city\":\"unknown\",\"household_context\":\"unknown\",\"discovery_channel\":\"unknown\",\"confidence_notes\":\"heuristic_v1 offline coder — replace with LLM when API keys are set\",\"refused_inferences\":[\"city:not_in_excerpt\",\"repeat_status:not_stated_in_excerpt\"]},\"raw_text\":\"{\\\"evidence_id\\\":\\\"EV-0029\\\",\\\"observed_statement\\\":\\\"Public App Store / Play aggregate context recorded during Wave 1: company disclosures and third-party summaries cite ~4.7–4.8 app-store rating across large volumes, while complaint sites over-represent unresolved failures. This item is a coverage note for bias handling, not a single-customer journey.\\\",\\\"interpretation\\\":\\\"Heuristic draft suggests codes [outcome_unresolved] from explicit lexical cues only; not a validated finding.\\\",\\\"journey_moment\\\":\\\"other\\\",\\\"codes\\\":[\\\"outcome_unresolved\\\"],\\\"sentiment\\\":\\\"unknown\\\",\\\"booking_or_repeat_status\\\":\\\"unknown\\\",\\\"service_category\\\":\\\"unknown\\\",\\\"city\\\":\\\"unknown\\\",\\\"household_context\\\":\\\"unknown\\\",\\\"discovery_channel\\\":\\\"unknown\\\",\\\"confidence_notes\\\":\\\"heuristic_v1 offline coder — replace with LLM when API keys are set\\\",\\\"refused_inferences\\\":[\\\"city:not_in_excerpt\\\",\\\"repeat_status:not_stated_in_excerpt\\\"]}\",\"guard_notes\":[]}",
+    "original_codes": [
+      "outcome_unresolved"
+    ],
+    "corrected_codes": [],
+    "original_journey_moment": "other",
+    "corrected_journey_moment": "other",
+    "original_repeat_status": "unknown",
+    "corrected_repeat_status": "unknown",
+    "reason": "Coverage/bias note is not customer journey testimony. Cleared journey-like coding; keep as context-only reviewed item.",
+    "reviewer_notes": "Useful for bias discussion; not for opportunity cards."
+  },
+  {
+    "correction_id": "CORR-005",
+    "evidence_id": "EV-0003",
+    "corrected_at": "2026-12-10T18:22:53.640Z",
+    "action": "correct",
+    "original_ai_output": "{\"schema_version\":\"coding-output-v1\",\"prompt_version\":\"coding-prompt-v1\",\"codebook_version\":\"v0\",\"provider\":\"heuristic\",\"model\":\"heuristic_v1\",\"coded_at\":\"2026-12-10T17:56:01.677Z\",\"draft\":{\"evidence_id\":\"EV-0003\",\"observed_statement\":\"Very disappointing experience. I have a cleaning subscription five days a week. The app does not allow bulk booking updates, so changes must be made manually by me or customer support. Support promised to update all my bookings individually but failed to complete them. An unfamiliar professional arrived, and while I wa\",\"interpretation\":\"Heuristic draft suggests codes [outcome_unresolved, outcome_satisfied] from explicit lexical cues only; not a validated finding.\",\"journey_moment\":\"follow_up\",\"codes\":[\"outcome_unresolved\",\"outcome_satisfied\"],\"sentiment\":\"negative\",\"booking_or_repeat_status\":\"stated_repeat\",\"service_category\":\"home_cleaning\",\"city\":\"unknown\",\"household_context\":\"unknown\",\"discovery_channel\":\"unknown\",\"confidence_notes\":\"heuristic_v1 offline coder — replace with LLM when API keys are set\",\"refused_inferences\":[\"city:not_in_excerpt\",\"booking_or_repeat_status:stated_repeat\"]},\"raw_text\":\"{\\\"evidence_id\\\":\\\"EV-0003\\\",\\\"observed_statement\\\":\\\"Very disappointing experience. I have a cleaning subscription five days a week. The app does not allow bulk booking updates, so changes must be made manually by me or customer support. Support promised to update all my bookings individually but failed to complete them. An unfamiliar professional arrived, and while I wa\\\",\\\"interpretation\\\":\\\"Heuristic draft suggests codes [outcome_unresolved, outcome_satisfied] from explicit lexical cues only; not a validated finding.\\\",\\\"journey_moment\\\":\\\"follow_up\\\",\\\"codes\\\":[\\\"outcome_unresolved\\\",\\\"outcome_satisfied\\\"],\\\"sentiment\\\":\\\"negative\\\",\\\"booking_or_repeat_status\\\":\\\"stated_repeat\\\",\\\"service_category\\\":\\\"home_cleaning\\\",\\\"city\\\":\\\"unknown\\\",\\\"household_context\\\":\\\"unknown\\\",\\\"discovery_channel\\\":\\\"unknown\\\",\\\"confidence_notes\\\":\\\"heuristic_v1 offline coder — replace with LLM when API keys are set\\\",\\\"refused_inferences\\\":[\\\"city:not_in_excerpt\\\"]}\",\"guard_notes\":[\"blocked unsupported stated_repeat; set unknown\"]}",
+    "original_codes": [
+      "outcome_unresolved",
+      "outcome_satisfied"
+    ],
+    "corrected_codes": [
+      "barrier_friction_rebook",
+      "outcome_unresolved",
+      "outcome_dissatisfied"
+    ],
+    "original_journey_moment": "follow_up",
+    "corrected_journey_moment": "follow_up",
+    "original_repeat_status": "stated_repeat",
+    "corrected_repeat_status": "stated_repeat",
+    "reason": "Golden set: removed false outcome_satisfied; added friction + dissatisfied from incomplete cleaning / failed bulk updates.",
+    "reviewer_notes": "Applied during Phase 6 golden-set quality pass."
+  },
+  {
+    "correction_id": "CORR-006",
+    "evidence_id": "EV-0006",
+    "corrected_at": "2026-12-10T18:22:53.640Z",
+    "action": "correct",
+    "original_ai_output": "{\"schema_version\":\"coding-output-v1\",\"prompt_version\":\"coding-prompt-v1\",\"codebook_version\":\"v0\",\"provider\":\"heuristic\",\"model\":\"heuristic_v1\",\"coded_at\":\"2026-12-10T17:56:01.688Z\",\"draft\":{\"evidence_id\":\"EV-0006\",\"observed_statement\":\"EVERY time I have booked a professional, they have either cancelled without letting me know or changed the time and the professional. No consistency and no way to properly speak to anyone. I have prebooked on the insistence of an agent. So I am stuck now. But once its done I will not use this terrible company again.\",\"interpretation\":\"Heuristic draft suggests codes [barrier_trust_broken, driver_saved_pro_or_habit, barrier_friction_rebook, outcome_satisfied] from explicit lexical cues only; not a validated finding.\",\"journey_moment\":\"repeat_decision\",\"codes\":[\"barrier_trust_broken\",\"driver_saved_pro_or_habit\",\"barrier_friction_rebook\",\"outcome_satisfied\"],\"sentiment\":\"negative\",\"booking_or_repeat_status\":\"stated_non_return\",\"service_category\":\"unknown\",\"city\":\"unknown\",\"household_context\":\"unknown\",\"discovery_channel\":\"unknown\",\"confidence_notes\":\"heuristic_v1 offline coder — replace with LLM when API keys are set\",\"refused_inferences\":[\"city:not_in_excerpt\"]},\"raw_text\":\"{\\\"evidence_id\\\":\\\"EV-0006\\\",\\\"observed_statement\\\":\\\"EVERY time I have booked a professional, they have either cancelled without letting me know or changed the time and the professional. No consistency and no way to properly speak to anyone. I have prebooked on the insistence of an agent. So I am stuck now. But once its done I will not use this terrible company again.\\\",\\\"interpretation\\\":\\\"Heuristic draft suggests codes [barrier_trust_broken, driver_saved_pro_or_habit, barrier_friction_rebook, outcome_satisfied] from explicit lexical cues only; not a validated finding.\\\",\\\"journey_moment\\\":\\\"repeat_decision\\\",\\\"codes\\\":[\\\"barrier_trust_broken\\\",\\\"driver_saved_pro_or_habit\\\",\\\"barrier_friction_rebook\\\",\\\"outcome_satisfied\\\"],\\\"sentiment\\\":\\\"negative\\\",\\\"booking_or_repeat_status\\\":\\\"stated_non_return\\\",\\\"service_category\\\":\\\"unknown\\\",\\\"city\\\":\\\"unknown\\\",\\\"household_context\\\":\\\"unknown\\\",\\\"discovery_channel\\\":\\\"unknown\\\",\\\"confidence_notes\\\":\\\"heuristic_v1 offline coder — replace with LLM when API keys are set\\\",\\\"refused_inferences\\\":[\\\"city:not_in_excerpt\\\"]}\",\"guard_notes\":[]}",
+    "original_codes": [
+      "barrier_trust_broken",
+      "driver_saved_pro_or_habit",
+      "barrier_friction_rebook",
+      "outcome_satisfied"
+    ],
+    "corrected_codes": [
+      "barrier_trust_broken",
+      "barrier_friction_rebook",
+      "outcome_dissatisfied"
+    ],
+    "original_journey_moment": "repeat_decision",
+    "corrected_journey_moment": "repeat_decision",
+    "original_repeat_status": "stated_non_return",
+    "corrected_repeat_status": "stated_non_return",
+    "reason": "Golden set: removed false habit/satisfied codes on explicit never-return cancellation story.",
+    "reviewer_notes": "Applied during Phase 6 golden-set quality pass."
+  },
+  {
+    "correction_id": "CORR-007",
+    "evidence_id": "EV-0007",
+    "corrected_at": "2026-12-10T18:22:53.640Z",
+    "action": "correct",
+    "original_ai_output": "{\"schema_version\":\"coding-output-v1\",\"prompt_version\":\"coding-prompt-v1\",\"codebook_version\":\"v0\",\"provider\":\"heuristic\",\"model\":\"heuristic_v1\",\"coded_at\":\"2026-12-10T17:56:01.691Z\",\"draft\":{\"evidence_id\":\"EV-0007\",\"observed_statement\":\"Wish we could give 0 star.The guy named Niteish is scammer.We paid rs 2500 but the ac issue remained unresolved.Its better to go with our regular technician atleast they hold accountability to resolve.\",\"interpretation\":\"Heuristic draft suggests codes [alt_local_pro] from explicit lexical cues only; not a validated finding.\",\"journey_moment\":\"repeat_decision\",\"codes\":[\"alt_local_pro\"],\"sentiment\":\"negative\",\"booking_or_repeat_status\":\"stated_non_return\",\"service_category\":\"ac_appliance\",\"city\":\"unknown\",\"household_context\":\"unknown\",\"discovery_channel\":\"unknown\",\"confidence_notes\":\"heuristic_v1 offline coder — replace with LLM when API keys are set\",\"refused_inferences\":[\"city:not_in_excerpt\"]},\"raw_text\":\"{\\\"evidence_id\\\":\\\"EV-0007\\\",\\\"observed_statement\\\":\\\"Wish we could give 0 star.The guy named Niteish is scammer.We paid rs 2500 but the ac issue remained unresolved.Its better to go with our regular technician atleast they hold accountability to resolve.\\\",\\\"interpretation\\\":\\\"Heuristic draft suggests codes [alt_local_pro] from explicit lexical cues only; not a validated finding.\\\",\\\"journey_moment\\\":\\\"repeat_decision\\\",\\\"codes\\\":[\\\"alt_local_pro\\\"],\\\"sentiment\\\":\\\"negative\\\",\\\"booking_or_repeat_status\\\":\\\"stated_non_return\\\",\\\"service_category\\\":\\\"ac_appliance\\\",\\\"city\\\":\\\"unknown\\\",\\\"household_context\\\":\\\"unknown\\\",\\\"discovery_channel\\\":\\\"unknown\\\",\\\"confidence_notes\\\":\\\"heuristic_v1 offline coder — replace with LLM when API keys are set\\\",\\\"refused_inferences\\\":[\\\"city:not_in_excerpt\\\"]}\",\"guard_notes\":[]}",
+    "original_codes": [
+      "alt_local_pro"
+    ],
+    "corrected_codes": [
+      "alt_local_pro",
+      "barrier_trust_broken",
+      "outcome_dissatisfied"
+    ],
+    "original_journey_moment": "repeat_decision",
+    "corrected_journey_moment": "repeat_decision",
+    "original_repeat_status": "stated_non_return",
+    "corrected_repeat_status": "stated_non_return",
+    "reason": "Golden set: under-coded scam/AC failure — added trust break + dissatisfied.",
+    "reviewer_notes": "Applied during Phase 6 golden-set quality pass."
+  },
+  {
+    "correction_id": "CORR-008",
+    "evidence_id": "EV-0008",
+    "corrected_at": "2026-12-10T18:22:53.640Z",
+    "action": "correct",
+    "original_ai_output": "{\"schema_version\":\"coding-output-v1\",\"prompt_version\":\"coding-prompt-v1\",\"codebook_version\":\"v0\",\"provider\":\"heuristic\",\"model\":\"heuristic_v1\",\"coded_at\":\"2026-12-10T17:56:01.695Z\",\"draft\":{\"evidence_id\":\"EV-0008\",\"observed_statement\":\"Urban Company promised 5 professionals and a 5.5-hour completion time, but only 3 people arrived, taking nearly 8 hours to finish. Even after all that time, the bathrooms and balconies were poorly cleaned. We pay a premium for professional service, and this level of quality is simply unacceptable and extremely disappoi\",\"interpretation\":\"Heuristic draft suggests codes [outcome_satisfied] from explicit lexical cues only; not a validated finding.\",\"journey_moment\":\"service_completion\",\"codes\":[\"outcome_satisfied\"],\"sentiment\":\"negative\",\"booking_or_repeat_status\":\"not_stated\",\"service_category\":\"home_cleaning\",\"city\":\"unknown\",\"household_context\":\"unknown\",\"discovery_channel\":\"unknown\",\"confidence_notes\":\"heuristic_v1 offline coder — replace with LLM when API keys are set\",\"refused_inferences\":[\"city:not_in_excerpt\"]},\"raw_text\":\"{\\\"evidence_id\\\":\\\"EV-0008\\\",\\\"observed_statement\\\":\\\"Urban Company promised 5 professionals and a 5.5-hour completion time, but only 3 people arrived, taking nearly 8 hours to finish. Even after all that time, the bathrooms and balconies were poorly cleaned. We pay a premium for professional service, and this level of quality is simply unacceptable and extremely disappoi\\\",\\\"interpretation\\\":\\\"Heuristic draft suggests codes [outcome_satisfied] from explicit lexical cues only; not a validated finding.\\\",\\\"journey_moment\\\":\\\"service_completion\\\",\\\"codes\\\":[\\\"outcome_satisfied\\\"],\\\"sentiment\\\":\\\"negative\\\",\\\"booking_or_repeat_status\\\":\\\"not_stated\\\",\\\"service_category\\\":\\\"home_cleaning\\\",\\\"city\\\":\\\"unknown\\\",\\\"household_context\\\":\\\"unknown\\\",\\\"discovery_channel\\\":\\\"unknown\\\",\\\"confidence_notes\\\":\\\"heuristic_v1 offline coder — replace with LLM when API keys are set\\\",\\\"refused_inferences\\\":[\\\"city:not_in_excerpt\\\"]}\",\"guard_notes\":[]}",
+    "original_codes": [
+      "outcome_satisfied"
+    ],
+    "corrected_codes": [
+      "outcome_dissatisfied"
+    ],
+    "original_journey_moment": "service_completion",
+    "corrected_journey_moment": "service_completion",
+    "original_repeat_status": "not_stated",
+    "corrected_repeat_status": "not_stated",
+    "reason": "Golden set: polarity inversion — 'unacceptable/disappointing' is outcome_dissatisfied.",
+    "reviewer_notes": "Applied during Phase 6 golden-set quality pass."
+  },
+  {
+    "correction_id": "CORR-009",
+    "evidence_id": "EV-0010",
+    "corrected_at": "2026-12-10T18:22:53.640Z",
+    "action": "correct",
+    "original_ai_output": "{\"schema_version\":\"coding-output-v1\",\"prompt_version\":\"coding-prompt-v1\",\"codebook_version\":\"v0\",\"provider\":\"heuristic\",\"model\":\"heuristic_v1\",\"coded_at\":\"2026-12-10T17:56:01.702Z\",\"draft\":{\"evidence_id\":\"EV-0010\",\"observed_statement\":\"Good and quick service for my appliance repair. The technician was on time and knew the issue and dresolved quickly.\",\"interpretation\":\"Heuristic draft suggests codes [outcome_satisfied] from explicit lexical cues only; not a validated finding.\",\"journey_moment\":\"service_completion\",\"codes\":[\"outcome_satisfied\"],\"sentiment\":\"positive\",\"booking_or_repeat_status\":\"unknown\",\"service_category\":\"ac_appliance\",\"city\":\"unknown\",\"household_context\":\"unknown\",\"discovery_channel\":\"unknown\",\"confidence_notes\":\"heuristic_v1 offline coder — replace with LLM when API keys are set\",\"refused_inferences\":[\"city:not_in_excerpt\",\"repeat_status:not_stated_in_excerpt\"]},\"raw_text\":\"{\\\"evidence_id\\\":\\\"EV-0010\\\",\\\"observed_statement\\\":\\\"Good and quick service for my appliance repair. The technician was on time and knew the issue and dresolved quickly.\\\",\\\"interpretation\\\":\\\"Heuristic draft suggests codes [outcome_satisfied] from explicit lexical cues only; not a validated finding.\\\",\\\"journey_moment\\\":\\\"service_completion\\\",\\\"codes\\\":[\\\"outcome_satisfied\\\"],\\\"sentiment\\\":\\\"positive\\\",\\\"booking_or_repeat_status\\\":\\\"unknown\\\",\\\"service_category\\\":\\\"ac_appliance\\\",\\\"city\\\":\\\"unknown\\\",\\\"household_context\\\":\\\"unknown\\\",\\\"discovery_channel\\\":\\\"unknown\\\",\\\"confidence_notes\\\":\\\"heuristic_v1 offline coder — replace with LLM when API keys are set\\\",\\\"refused_inferences\\\":[\\\"city:not_in_excerpt\\\",\\\"repeat_status:not_stated_in_excerpt\\\"]}\",\"guard_notes\":[]}",
+    "original_codes": [
+      "outcome_satisfied"
+    ],
+    "corrected_codes": [
+      "outcome_satisfied"
+    ],
+    "original_journey_moment": "service_completion",
+    "corrected_journey_moment": "service_completion",
+    "original_repeat_status": "unknown",
+    "corrected_repeat_status": "not_stated",
+    "reason": "Golden set: prefer not_stated over unknown when repeat intent is simply omitted.",
+    "reviewer_notes": "Applied during Phase 6 golden-set quality pass."
+  },
+  {
+    "correction_id": "CORR-010",
+    "evidence_id": "EV-0022",
+    "corrected_at": "2026-12-10T18:22:53.640Z",
+    "action": "correct",
+    "original_ai_output": "{\"schema_version\":\"coding-output-v1\",\"prompt_version\":\"coding-prompt-v1\",\"codebook_version\":\"v0\",\"provider\":\"heuristic\",\"model\":\"heuristic_v1\",\"coded_at\":\"2026-12-10T17:56:01.754Z\",\"draft\":{\"evidence_id\":\"EV-0022\",\"observed_statement\":\"Yes, AC service, electrician, plumber, painting. I've tried these services and had a great experience mostly. Haven't tried their spa because parents aren't comfortable bringing spa people home. They are really knowledgeable and don't rip me off. I had a terrible experience with a few arrogant local plumbers who asked \",\"interpretation\":\"Heuristic draft suggests codes [barrier_trust_broken, outcome_satisfied] from explicit lexical cues only; not a validated finding.\",\"journey_moment\":\"repeat_decision\",\"codes\":[\"barrier_trust_broken\",\"outcome_satisfied\"],\"sentiment\":\"positive\",\"booking_or_repeat_status\":\"stated_repeat\",\"service_category\":\"plumbing\",\"city\":\"Navi Mumbai\",\"household_context\":\"family\",\"discovery_channel\":\"unknown\",\"confidence_notes\":\"heuristic_v1 offline coder — replace with LLM when API keys are set\",\"refused_inferences\":[\"city:not_in_excerpt\"]},\"raw_text\":\"{\\\"evidence_id\\\":\\\"EV-0022\\\",\\\"observed_statement\\\":\\\"Yes, AC service, electrician, plumber, painting. I've tried these services and had a great experience mostly. Haven't tried their spa because parents aren't comfortable bringing spa people home. They are really knowledgeable and don't rip me off. I had a terrible experience with a few arrogant local plumbers who asked \\\",\\\"interpretation\\\":\\\"Heuristic draft suggests codes [barrier_trust_broken, outcome_satisfied] from explicit lexical cues only; not a validated finding.\\\",\\\"journey_moment\\\":\\\"repeat_decision\\\",\\\"codes\\\":[\\\"barrier_trust_broken\\\",\\\"outcome_satisfied\\\"],\\\"sentiment\\\":\\\"positive\\\",\\\"booking_or_repeat_status\\\":\\\"stated_repeat\\\",\\\"service_category\\\":\\\"plumbing\\\",\\\"city\\\":\\\"Navi Mumbai\\\",\\\"household_context\\\":\\\"family\\\",\\\"discovery_channel\\\":\\\"unknown\\\",\\\"confidence_notes\\\":\\\"heuristic_v1 offline coder — replace with LLM when API keys are set\\\",\\\"refused_inferences\\\":[\\\"city:not_in_excerpt\\\"]}\",\"guard_notes\":[]}",
+    "original_codes": [
+      "barrier_trust_broken",
+      "outcome_satisfied"
+    ],
+    "corrected_codes": [
+      "outcome_satisfied"
+    ],
+    "original_journey_moment": "repeat_decision",
+    "corrected_journey_moment": "repeat_decision",
+    "original_repeat_status": "stated_repeat",
+    "corrected_repeat_status": "stated_repeat",
+    "reason": "Golden set: removed false barrier_trust_broken (local plumbers, not UC); multi-category services.",
+    "reviewer_notes": "Applied during Phase 6 golden-set quality pass."
+  }
+]

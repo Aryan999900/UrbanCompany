@@ -1,0 +1,49 @@
+# Dependencies
+**/node_modules/
+**/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Next.js / build
+**/.next/
+**/out/
+**/build/
+**/*.tsbuildinfo
+
+# Env & secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Vercel
+**/.vercel
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.pem
+.idea/
+.vscode/
+
+# Logs / debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Local runtime store (seed lives in AI-Discovery-Engine/web/src/data)
+AI-Discovery-Engine/web/data/store/
+
+# Nested git (repo root is UrbanCompany)
+AI-Discovery-Engine/web/.git/
+
+# Cursor / agent local
+.cursor/
+agent-tools/
+**/agent-transcripts/
+
+AI-Discovery-Engine/Untitled

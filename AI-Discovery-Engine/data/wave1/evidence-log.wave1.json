@@ -1,0 +1,1034 @@
+{
+  "generated_at": "2026-12-10T18:22:53.642Z",
+  "wave": "wave1",
+  "sources_and_volume": {
+    "evidence_n": 30,
+    "by_source_class": {
+      "app_review": 5,
+      "complaint_review": 9,
+      "reddit": 12,
+      "youtube": 2,
+      "company_disclosure": 2
+    },
+    "customer_voice_n": 28,
+    "company_disclosure_n": 2,
+    "reviewed_or_corrected": 30,
+    "ai_draft_remaining": 0
+  },
+  "golden_set": {
+    "version": "golden-set-v1",
+    "wave": "wave1",
+    "locked_at": "2026-12-10T18:45:00.000Z",
+    "n": 20,
+    "selection_rule": "Stratified across source classes present in Wave 1 (app_review, complaint_review, reddit, youtube, company_disclosure). Theme/code coverage: friction, trust, habit, local-alt, unresolved, price, insufficient creator, company KPI.",
+    "labeling_protocol": "Human labels set independently against excerpts + codebook v1, without treating Phase 4 rubber-stamp approvals as authoritative. Engine labels = original heuristic_v1 draft from ai_output. Agreement = engine vs human golden labels (not vs Phase 4 store).",
+    "sample_size_caveat": "n=20 is a quality audit sample, not a reliability proof. Do not overstate engine accuracy from these rates.",
+    "items": [
+      {
+        "evidence_id": "EV-0001",
+        "source_class": "app_review",
+        "theme_tags": [
+          "price_continuity",
+          "rebook_friction"
+        ],
+        "engine": {
+          "codes": [],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_repeat",
+          "sentiment": "negative",
+          "service_category": "home_cleaning"
+        },
+        "human": {
+          "codes": [
+            "expect_fair_price_transparency",
+            "barrier_friction_rebook",
+            "outcome_dissatisfied"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_repeat",
+          "sentiment": "negative",
+          "service_category": "home_cleaning"
+        },
+        "notes": "Engine left codes empty; human recovered price + friction from renewal jump."
+      },
+      {
+        "evidence_id": "EV-0002",
+        "source_class": "app_review",
+        "theme_tags": [
+          "rebook_friction",
+          "unresolved"
+        ],
+        "engine": {
+          "codes": [
+            "barrier_friction_rebook",
+            "outcome_unresolved"
+          ],
+          "journey_moment": "booking",
+          "booking_or_repeat_status": "not_stated",
+          "sentiment": "negative",
+          "service_category": "home_cleaning"
+        },
+        "human": {
+          "codes": [
+            "barrier_friction_rebook",
+            "outcome_unresolved"
+          ],
+          "journey_moment": "booking",
+          "booking_or_repeat_status": "not_stated",
+          "sentiment": "negative",
+          "service_category": "home_cleaning"
+        },
+        "notes": "Full agreement."
+      },
+      {
+        "evidence_id": "EV-0003",
+        "source_class": "app_review",
+        "theme_tags": [
+          "unresolved",
+          "rebook_friction"
+        ],
+        "engine": {
+          "codes": [
+            "outcome_unresolved",
+            "outcome_satisfied"
+          ],
+          "journey_moment": "follow_up",
+          "booking_or_repeat_status": "stated_repeat",
+          "sentiment": "negative",
+          "service_category": "home_cleaning"
+        },
+        "human": {
+          "codes": [
+            "barrier_friction_rebook",
+            "outcome_unresolved",
+            "outcome_dissatisfied"
+          ],
+          "journey_moment": "follow_up",
+          "booking_or_repeat_status": "stated_repeat",
+          "sentiment": "negative",
+          "service_category": "home_cleaning"
+        },
+        "notes": "Engine false-positive outcome_satisfied on a stress/incomplete cleaning story; missed booking-update friction."
+      },
+      {
+        "evidence_id": "EV-0004",
+        "source_class": "app_review",
+        "theme_tags": [
+          "trust",
+          "rebook_friction"
+        ],
+        "engine": {
+          "codes": [
+            "barrier_trust_broken",
+            "barrier_friction_rebook"
+          ],
+          "journey_moment": "service_completion",
+          "booking_or_repeat_status": "stated_non_return",
+          "sentiment": "mixed",
+          "service_category": "home_cleaning"
+        },
+        "human": {
+          "codes": [
+            "barrier_trust_broken",
+            "barrier_friction_rebook"
+          ],
+          "journey_moment": "service_completion",
+          "booking_or_repeat_status": "stated_non_return",
+          "sentiment": "mixed",
+          "service_category": "home_cleaning"
+        },
+        "notes": "Full agreement. Language/comms tension + stated non-return."
+      },
+      {
+        "evidence_id": "EV-0005",
+        "source_class": "complaint_review",
+        "theme_tags": [
+          "dissatisfaction"
+        ],
+        "engine": {
+          "codes": [
+            "outcome_dissatisfied"
+          ],
+          "journey_moment": "service_completion",
+          "booking_or_repeat_status": "not_stated",
+          "sentiment": "negative",
+          "service_category": "home_cleaning"
+        },
+        "human": {
+          "codes": [
+            "outcome_dissatisfied"
+          ],
+          "journey_moment": "service_completion",
+          "booking_or_repeat_status": "not_stated",
+          "sentiment": "negative",
+          "service_category": "home_cleaning"
+        },
+        "notes": "Full agreement."
+      },
+      {
+        "evidence_id": "EV-0006",
+        "source_class": "complaint_review",
+        "theme_tags": [
+          "trust",
+          "rebook_friction"
+        ],
+        "engine": {
+          "codes": [
+            "barrier_trust_broken",
+            "driver_saved_pro_or_habit",
+            "barrier_friction_rebook",
+            "outcome_satisfied"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_non_return",
+          "sentiment": "negative",
+          "service_category": "unknown"
+        },
+        "human": {
+          "codes": [
+            "barrier_trust_broken",
+            "barrier_friction_rebook",
+            "outcome_dissatisfied"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_non_return",
+          "sentiment": "negative",
+          "service_category": "unknown"
+        },
+        "notes": "Engine lexical false positives: habit + satisfied on an explicit never-return cancellation story."
+      },
+      {
+        "evidence_id": "EV-0007",
+        "source_class": "complaint_review",
+        "theme_tags": [
+          "local_exit",
+          "trust"
+        ],
+        "engine": {
+          "codes": [
+            "alt_local_pro"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_non_return",
+          "sentiment": "negative",
+          "service_category": "ac_appliance"
+        },
+        "human": {
+          "codes": [
+            "alt_local_pro",
+            "barrier_trust_broken",
+            "outcome_dissatisfied"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_non_return",
+          "sentiment": "negative",
+          "service_category": "ac_appliance"
+        },
+        "notes": "Engine under-coded; human adds trust break + dissatisfaction grounded in scam/AC unresolved language."
+      },
+      {
+        "evidence_id": "EV-0008",
+        "source_class": "complaint_review",
+        "theme_tags": [
+          "dissatisfaction"
+        ],
+        "engine": {
+          "codes": [
+            "outcome_satisfied"
+          ],
+          "journey_moment": "service_completion",
+          "booking_or_repeat_status": "not_stated",
+          "sentiment": "negative",
+          "service_category": "home_cleaning"
+        },
+        "human": {
+          "codes": [
+            "outcome_dissatisfied"
+          ],
+          "journey_moment": "service_completion",
+          "booking_or_repeat_status": "not_stated",
+          "sentiment": "negative",
+          "service_category": "home_cleaning"
+        },
+        "notes": "Clear polarity inversion: 'unacceptable/disappointing' coded as outcome_satisfied."
+      },
+      {
+        "evidence_id": "EV-0010",
+        "source_class": "complaint_review",
+        "theme_tags": [
+          "satisfaction"
+        ],
+        "engine": {
+          "codes": [
+            "outcome_satisfied"
+          ],
+          "journey_moment": "service_completion",
+          "booking_or_repeat_status": "unknown",
+          "sentiment": "positive",
+          "service_category": "ac_appliance"
+        },
+        "human": {
+          "codes": [
+            "outcome_satisfied"
+          ],
+          "journey_moment": "service_completion",
+          "booking_or_repeat_status": "not_stated",
+          "sentiment": "positive",
+          "service_category": "ac_appliance"
+        },
+        "notes": "Codes agree; human prefers not_stated over unknown when excerpt simply omits repeat intent."
+      },
+      {
+        "evidence_id": "EV-0011",
+        "source_class": "complaint_review",
+        "theme_tags": [
+          "trust",
+          "unresolved"
+        ],
+        "engine": {
+          "codes": [
+            "barrier_trust_broken",
+            "outcome_unresolved"
+          ],
+          "journey_moment": "follow_up",
+          "booking_or_repeat_status": "stated_non_return",
+          "sentiment": "negative",
+          "service_category": "ac_appliance"
+        },
+        "human": {
+          "codes": [
+            "barrier_trust_broken",
+            "outcome_unresolved"
+          ],
+          "journey_moment": "follow_up",
+          "booking_or_repeat_status": "stated_non_return",
+          "sentiment": "negative",
+          "service_category": "ac_appliance"
+        },
+        "notes": "Full agreement."
+      },
+      {
+        "evidence_id": "EV-0014",
+        "source_class": "reddit",
+        "theme_tags": [
+          "habit",
+          "satisfaction"
+        ],
+        "engine": {
+          "codes": [
+            "barrier_trust_broken",
+            "driver_saved_pro_or_habit",
+            "outcome_satisfied"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_repeat",
+          "sentiment": "positive",
+          "service_category": "plumbing"
+        },
+        "human": {
+          "codes": [
+            "driver_saved_pro_or_habit",
+            "outcome_satisfied"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_repeat",
+          "sentiment": "positive",
+          "service_category": "plumbing"
+        },
+        "notes": "False barrier_trust_broken on positive multi-year user (CORR-001)."
+      },
+      {
+        "evidence_id": "EV-0015",
+        "source_class": "reddit",
+        "theme_tags": [
+          "habit",
+          "satisfaction"
+        ],
+        "engine": {
+          "codes": [
+            "driver_saved_pro_or_habit",
+            "outcome_satisfied"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_repeat",
+          "sentiment": "positive",
+          "service_category": "salon"
+        },
+        "human": {
+          "codes": [
+            "driver_saved_pro_or_habit",
+            "outcome_satisfied"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_repeat",
+          "sentiment": "positive",
+          "service_category": "salon"
+        },
+        "notes": "Full agreement."
+      },
+      {
+        "evidence_id": "EV-0016",
+        "source_class": "reddit",
+        "theme_tags": [
+          "local_exit",
+          "price"
+        ],
+        "engine": {
+          "codes": [
+            "alt_local_pro",
+            "alt_neighbour_family_referral"
+          ],
+          "journey_moment": "discovery",
+          "booking_or_repeat_status": "not_stated",
+          "sentiment": "mixed",
+          "service_category": "unknown"
+        },
+        "human": {
+          "codes": [
+            "alt_local_pro",
+            "alt_neighbour_family_referral"
+          ],
+          "journey_moment": "discovery",
+          "booking_or_repeat_status": "not_stated",
+          "sentiment": "mixed",
+          "service_category": "unknown"
+        },
+        "notes": "Full agreement. Price-high vs local preference."
+      },
+      {
+        "evidence_id": "EV-0017",
+        "source_class": "reddit",
+        "theme_tags": [
+          "habit",
+          "saved_pro"
+        ],
+        "engine": {
+          "codes": [
+            "driver_saved_pro_or_habit",
+            "outcome_satisfied"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_repeat",
+          "sentiment": "positive",
+          "service_category": "salon"
+        },
+        "human": {
+          "codes": [
+            "driver_saved_pro_or_habit",
+            "outcome_satisfied"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_repeat",
+          "sentiment": "positive",
+          "service_category": "salon"
+        },
+        "notes": "Full agreement."
+      },
+      {
+        "evidence_id": "EV-0018",
+        "source_class": "reddit",
+        "theme_tags": [
+          "trust"
+        ],
+        "engine": {
+          "codes": [
+            "barrier_trust_broken",
+            "outcome_dissatisfied"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_non_return",
+          "sentiment": "negative",
+          "service_category": "electrician"
+        },
+        "human": {
+          "codes": [
+            "barrier_trust_broken",
+            "outcome_dissatisfied"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_non_return",
+          "sentiment": "negative",
+          "service_category": "electrician"
+        },
+        "notes": "Full agreement."
+      },
+      {
+        "evidence_id": "EV-0021",
+        "source_class": "reddit",
+        "theme_tags": [
+          "habit"
+        ],
+        "engine": {
+          "codes": [
+            "driver_saved_pro_or_habit"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_repeat",
+          "sentiment": "positive",
+          "service_category": "home_cleaning"
+        },
+        "human": {
+          "codes": [
+            "driver_saved_pro_or_habit"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_repeat",
+          "sentiment": "positive",
+          "service_category": "home_cleaning"
+        },
+        "notes": "Full agreement."
+      },
+      {
+        "evidence_id": "EV-0022",
+        "source_class": "reddit",
+        "theme_tags": [
+          "satisfaction"
+        ],
+        "engine": {
+          "codes": [
+            "barrier_trust_broken",
+            "outcome_satisfied"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_repeat",
+          "sentiment": "positive",
+          "service_category": "plumbing"
+        },
+        "human": {
+          "codes": [
+            "outcome_satisfied"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_repeat",
+          "sentiment": "positive",
+          "service_category": "multi_category"
+        },
+        "notes": "Trust-break false positive: 'Never booked locally' refers to bad local plumbers, not UC. Service category multi (AC/electrical/plumbing/painting)."
+      },
+      {
+        "evidence_id": "EV-0025",
+        "source_class": "youtube",
+        "theme_tags": [
+          "creator_insufficient"
+        ],
+        "engine": {
+          "codes": [
+            "insufficient"
+          ],
+          "journey_moment": "service_completion",
+          "booking_or_repeat_status": "unknown",
+          "sentiment": "positive",
+          "service_category": "ac_appliance"
+        },
+        "human": {
+          "codes": [
+            "insufficient"
+          ],
+          "journey_moment": "service_completion",
+          "booking_or_repeat_status": "unknown",
+          "sentiment": "positive",
+          "service_category": "ac_appliance"
+        },
+        "notes": "Full agreement. Creator review kept as insufficient for customer journey claims."
+      },
+      {
+        "evidence_id": "EV-0026",
+        "source_class": "youtube",
+        "theme_tags": [
+          "creator_insufficient"
+        ],
+        "engine": {
+          "codes": [
+            "insufficient"
+          ],
+          "journey_moment": "later_need",
+          "booking_or_repeat_status": "insufficient_timing",
+          "sentiment": "mixed",
+          "service_category": "ac_appliance"
+        },
+        "human": {
+          "codes": [
+            "insufficient"
+          ],
+          "journey_moment": "later_need",
+          "booking_or_repeat_status": "insufficient_timing",
+          "sentiment": "mixed",
+          "service_category": "ac_appliance"
+        },
+        "notes": "Full agreement on insufficient / timing caveats."
+      },
+      {
+        "evidence_id": "EV-0027",
+        "source_class": "company_disclosure",
+        "theme_tags": [
+          "company_context"
+        ],
+        "engine": {
+          "codes": [
+            "driver_saved_pro_or_habit"
+          ],
+          "journey_moment": "other",
+          "booking_or_repeat_status": "unknown",
+          "sentiment": null,
+          "service_category": "unknown"
+        },
+        "human": {
+          "codes": [],
+          "journey_moment": "other",
+          "booking_or_repeat_status": "unknown",
+          "sentiment": null,
+          "service_category": "unknown"
+        },
+        "notes": "Company KPI text must not receive customer habit codes (CORR-002)."
+      }
+    ]
+  },
+  "agreement": {
+    "version": "agreement-v1",
+    "wave": "wave1",
+    "generated_at": "2026-12-10T18:22:53.642Z",
+    "n": 20,
+    "sample_size_caveat": "n=20 is a quality audit sample, not a reliability proof. Do not overstate engine accuracy from these rates.",
+    "overall_exact": {
+      "agree": 11,
+      "total": 20,
+      "rate": 0.55
+    },
+    "by_dimension": [
+      {
+        "dimension": "codes",
+        "agree": 12,
+        "total": 20,
+        "rate": 0.6,
+        "disagree_ids": [
+          "EV-0001",
+          "EV-0003",
+          "EV-0006",
+          "EV-0007",
+          "EV-0008",
+          "EV-0014",
+          "EV-0022",
+          "EV-0027"
+        ]
+      },
+      {
+        "dimension": "journey_moment",
+        "agree": 20,
+        "total": 20,
+        "rate": 1,
+        "disagree_ids": []
+      },
+      {
+        "dimension": "booking_or_repeat_status",
+        "agree": 19,
+        "total": 20,
+        "rate": 0.95,
+        "disagree_ids": [
+          "EV-0010"
+        ]
+      },
+      {
+        "dimension": "sentiment",
+        "agree": 20,
+        "total": 20,
+        "rate": 1,
+        "disagree_ids": []
+      },
+      {
+        "dimension": "service_category",
+        "agree": 19,
+        "total": 20,
+        "rate": 0.95,
+        "disagree_ids": [
+          "EV-0022"
+        ]
+      }
+    ],
+    "disagreements": [
+      {
+        "evidence_id": "EV-0001",
+        "source_class": "app_review",
+        "dimensions": [
+          "codes"
+        ],
+        "engine": {
+          "codes": [],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_repeat",
+          "sentiment": "negative",
+          "service_category": "home_cleaning"
+        },
+        "human": {
+          "codes": [
+            "expect_fair_price_transparency",
+            "barrier_friction_rebook",
+            "outcome_dissatisfied"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_repeat",
+          "sentiment": "negative",
+          "service_category": "home_cleaning"
+        },
+        "root_cause": "prompt/heuristic gap — price cues not in lexical map",
+        "notes": "Engine left codes empty; human recovered price + friction from renewal jump."
+      },
+      {
+        "evidence_id": "EV-0003",
+        "source_class": "app_review",
+        "dimensions": [
+          "codes"
+        ],
+        "engine": {
+          "codes": [
+            "outcome_unresolved",
+            "outcome_satisfied"
+          ],
+          "journey_moment": "follow_up",
+          "booking_or_repeat_status": "stated_repeat",
+          "sentiment": "negative",
+          "service_category": "home_cleaning"
+        },
+        "human": {
+          "codes": [
+            "barrier_friction_rebook",
+            "outcome_unresolved",
+            "outcome_dissatisfied"
+          ],
+          "journey_moment": "follow_up",
+          "booking_or_repeat_status": "stated_repeat",
+          "sentiment": "negative",
+          "service_category": "home_cleaning"
+        },
+        "root_cause": "ambiguity + polarity leak — 'subscription' cues flipped satisfaction",
+        "notes": "Engine false-positive outcome_satisfied on a stress/incomplete cleaning story; missed booking-update friction."
+      },
+      {
+        "evidence_id": "EV-0006",
+        "source_class": "complaint_review",
+        "dimensions": [
+          "codes"
+        ],
+        "engine": {
+          "codes": [
+            "barrier_trust_broken",
+            "driver_saved_pro_or_habit",
+            "barrier_friction_rebook",
+            "outcome_satisfied"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_non_return",
+          "sentiment": "negative",
+          "service_category": "unknown"
+        },
+        "human": {
+          "codes": [
+            "barrier_trust_broken",
+            "barrier_friction_rebook",
+            "outcome_dissatisfied"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_non_return",
+          "sentiment": "negative",
+          "service_category": "unknown"
+        },
+        "root_cause": "lexical false positive — 'professional'/'booked' triggered habit/satisfied",
+        "notes": "Engine lexical false positives: habit + satisfied on an explicit never-return cancellation story."
+      },
+      {
+        "evidence_id": "EV-0007",
+        "source_class": "complaint_review",
+        "dimensions": [
+          "codes"
+        ],
+        "engine": {
+          "codes": [
+            "alt_local_pro"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_non_return",
+          "sentiment": "negative",
+          "service_category": "ac_appliance"
+        },
+        "human": {
+          "codes": [
+            "alt_local_pro",
+            "barrier_trust_broken",
+            "outcome_dissatisfied"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_non_return",
+          "sentiment": "negative",
+          "service_category": "ac_appliance"
+        },
+        "root_cause": "under-coding — scam language needed trust + dissatisfied",
+        "notes": "Engine under-coded; human adds trust break + dissatisfaction grounded in scam/AC unresolved language."
+      },
+      {
+        "evidence_id": "EV-0008",
+        "source_class": "complaint_review",
+        "dimensions": [
+          "codes"
+        ],
+        "engine": {
+          "codes": [
+            "outcome_satisfied"
+          ],
+          "journey_moment": "service_completion",
+          "booking_or_repeat_status": "not_stated",
+          "sentiment": "negative",
+          "service_category": "home_cleaning"
+        },
+        "human": {
+          "codes": [
+            "outcome_dissatisfied"
+          ],
+          "journey_moment": "service_completion",
+          "booking_or_repeat_status": "not_stated",
+          "sentiment": "negative",
+          "service_category": "home_cleaning"
+        },
+        "root_cause": "polarity inversion — 'quality' token fired outcome_satisfied",
+        "notes": "Clear polarity inversion: 'unacceptable/disappointing' coded as outcome_satisfied."
+      },
+      {
+        "evidence_id": "EV-0010",
+        "source_class": "complaint_review",
+        "dimensions": [
+          "booking_or_repeat_status"
+        ],
+        "engine": {
+          "codes": [
+            "outcome_satisfied"
+          ],
+          "journey_moment": "service_completion",
+          "booking_or_repeat_status": "unknown",
+          "sentiment": "positive",
+          "service_category": "ac_appliance"
+        },
+        "human": {
+          "codes": [
+            "outcome_satisfied"
+          ],
+          "journey_moment": "service_completion",
+          "booking_or_repeat_status": "not_stated",
+          "sentiment": "positive",
+          "service_category": "ac_appliance"
+        },
+        "root_cause": "unknown vs not_stated convention — missing context not ignorance",
+        "notes": "Codes agree; human prefers not_stated over unknown when excerpt simply omits repeat intent."
+      },
+      {
+        "evidence_id": "EV-0014",
+        "source_class": "reddit",
+        "dimensions": [
+          "codes"
+        ],
+        "engine": {
+          "codes": [
+            "barrier_trust_broken",
+            "driver_saved_pro_or_habit",
+            "outcome_satisfied"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_repeat",
+          "sentiment": "positive",
+          "service_category": "plumbing"
+        },
+        "human": {
+          "codes": [
+            "driver_saved_pro_or_habit",
+            "outcome_satisfied"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_repeat",
+          "sentiment": "positive",
+          "service_category": "plumbing"
+        },
+        "root_cause": "lexical false positive — 'issues' negated still fired trust break",
+        "notes": "False barrier_trust_broken on positive multi-year user (CORR-001)."
+      },
+      {
+        "evidence_id": "EV-0022",
+        "source_class": "reddit",
+        "dimensions": [
+          "codes",
+          "service_category"
+        ],
+        "engine": {
+          "codes": [
+            "barrier_trust_broken",
+            "outcome_satisfied"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_repeat",
+          "sentiment": "positive",
+          "service_category": "plumbing"
+        },
+        "human": {
+          "codes": [
+            "outcome_satisfied"
+          ],
+          "journey_moment": "repeat_decision",
+          "booking_or_repeat_status": "stated_repeat",
+          "sentiment": "positive",
+          "service_category": "multi_category"
+        },
+        "root_cause": "missing context — local-plumber trust story attributed to UC",
+        "notes": "Trust-break false positive: 'Never booked locally' refers to bad local plumbers, not UC. Service category multi (AC/electrical/plumbing/painting)."
+      },
+      {
+        "evidence_id": "EV-0027",
+        "source_class": "company_disclosure",
+        "dimensions": [
+          "codes"
+        ],
+        "engine": {
+          "codes": [
+            "driver_saved_pro_or_habit"
+          ],
+          "journey_moment": "other",
+          "booking_or_repeat_status": "unknown",
+          "sentiment": null,
+          "service_category": "unknown"
+        },
+        "human": {
+          "codes": [],
+          "journey_moment": "other",
+          "booking_or_repeat_status": "unknown",
+          "sentiment": null,
+          "service_category": "unknown"
+        },
+        "root_cause": "source-class error — company KPI coded as customer habit",
+        "notes": "Company KPI text must not receive customer habit codes (CORR-002)."
+      }
+    ],
+    "stratification": {
+      "app_review": 4,
+      "complaint_review": 6,
+      "reddit": 7,
+      "youtube": 2,
+      "company_disclosure": 1
+    }
+  },
+  "correction_examples": {
+    "version": "correction-examples-v1",
+    "wave": "wave1",
+    "finalized_at": "2026-12-10T18:45:00.000Z",
+    "note": "Three representative rejected/corrected AI outputs for the AI Evidence Log. Full trail remains in corrections.json (CORR-001…).",
+    "examples": [
+      {
+        "example_id": "EX-01",
+        "evidence_id": "EV-0014",
+        "source_class": "reddit",
+        "original_ai_codes": [
+          "barrier_trust_broken",
+          "driver_saved_pro_or_habit",
+          "outcome_satisfied"
+        ],
+        "corrected_codes": [
+          "driver_saved_pro_or_habit",
+          "outcome_satisfied"
+        ],
+        "original_excerpt_summary": "Positive multi-year UC user; go-to for home services; never faced issues; skilled professionals.",
+        "reason": "AI applied barrier_trust_broken to a clearly positive returner. Negated 'issues' language must not fire trust-break.",
+        "root_cause": "lexical false positive / prompt gap",
+        "linked_correction_id": "CORR-001"
+      },
+      {
+        "example_id": "EX-02",
+        "evidence_id": "EV-0008",
+        "source_class": "complaint_review",
+        "original_ai_codes": [
+          "outcome_satisfied"
+        ],
+        "corrected_codes": [
+          "outcome_dissatisfied"
+        ],
+        "original_excerpt_summary": "Promised 5 pros / 5.5 hours; only 3 arrived / ~8 hours; poorly cleaned; 'unacceptable and extremely disappointing'.",
+        "reason": "Polarity inversion — engine coded satisfaction on an explicit quality failure complaint.",
+        "root_cause": "polarity / 'quality' token leak",
+        "linked_correction_id": "CORR-008"
+      },
+      {
+        "example_id": "EX-03",
+        "evidence_id": "EV-0027",
+        "source_class": "company_disclosure",
+        "original_ai_codes": [
+          "driver_saved_pro_or_habit"
+        ],
+        "corrected_codes": [],
+        "original_excerpt_summary": "FY23 company disclosure: avg rating 4.82; repeat customers ~77% of NTV.",
+        "reason": "Company KPI language is business context, not a customer stating habit or saved-pro behaviour.",
+        "root_cause": "source-class / codebook boundary failure",
+        "linked_correction_id": "CORR-002"
+      }
+    ]
+  },
+  "quality_checklist": {
+    "version": "quality-checklist-v1",
+    "wave": "wave1",
+    "signed_off_at": "2026-12-10T18:45:00.000Z",
+    "signed_off_by": "researcher (Phase 6)",
+    "items": [
+      {
+        "id": "Q-provenance",
+        "label": "Every included item has evidence_id, source_id, locator, collected_at, access_method",
+        "status": "pass",
+        "notes": "Home overview + store seed audit; Wave 1 n=30 all have provenance fields."
+      },
+      {
+        "id": "Q-context",
+        "label": "Excerpts retain enough context; paraphrase/translation flagged",
+        "status": "pass",
+        "notes": "excerpt_is_translation_or_paraphrase used where applicable; creator/company items labeled in excerpt."
+      },
+      {
+        "id": "Q-codes",
+        "label": "Codes come from codebook; unknown remains first-class",
+        "status": "pass",
+        "notes": "Codebook v1; city/household/discovery unknowns audited in Phase 4."
+      },
+      {
+        "id": "Q-unsupported",
+        "label": "Unsupported claims removed from opportunity brief",
+        "status": "pass",
+        "notes": "Brief uses public-item counts only; no customer-level 90-day rates; limitations listed; polarity false positives corrected before re-synthesis."
+      },
+      {
+        "id": "Q-dupes",
+        "label": "Duplicates flagged / dispositioned",
+        "status": "pass",
+        "notes": "No pending duplicate merges in Wave 1; disposition field supported."
+      },
+      {
+        "id": "Q-unknowns",
+        "label": "Unknowns not inferred into demographics or repeat rates",
+        "status": "pass",
+        "notes": "Golden-set EV-0010 documents unknown vs not_stated convention."
+      },
+      {
+        "id": "Q-bias",
+        "label": "Bias banners present on themes/opportunities; source mix logged",
+        "status": "pass",
+        "notes": "Coverage page + synthesis bias notes; complaint over-representation called out."
+      },
+      {
+        "id": "Q-golden",
+        "label": "~20-item golden set with agreement numerators/denominators",
+        "status": "pass",
+        "notes": "See golden-set.json + agreement report; n=20 stratified."
+      },
+      {
+        "id": "Q-corrections",
+        "label": "2–3 rejected/corrected AI examples finalized",
+        "status": "pass",
+        "notes": "correction-examples-pack.json EX-01…EX-03."
+      }
+    ],
+    "open_risks": [
+      "heuristic_v1 still under/over-codes without LLM keys — treat agreement rates as audit, not model SLA.",
+      "Silent non-returners remain invisible in public corpus.",
+      "Thin cells (e.g. price continuity OPP-04) stay provisional."
+    ]
+  }
+}

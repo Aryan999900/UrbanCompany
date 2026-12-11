@@ -1,0 +1,34 @@
+{
+  "name": "web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "phase5:synthesis": "tsx scripts/phase5-synthesis.ts",
+    "phase6:validate": "tsx scripts/phase6-validate.ts",
+    "wave2:fetch": "tsx scripts/wave2-fetch-play-reviews.ts",
+    "wave2:import": "tsx scripts/wave2-import-play-reviews.ts",
+    "wave2:balanced": "tsx scripts/wave2-rebuild-balanced.ts"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "app-store-scraper": "^0.18.0",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "google-play-scraper": "^10.1.4",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  }
+}

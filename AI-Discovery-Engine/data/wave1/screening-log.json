@@ -1,0 +1,69 @@
+{
+  "wave": "wave1",
+  "collected_at": "2026-12-10",
+  "access_method": "manual_from_public_pages_and_public_reddit_json",
+  "included_count": 30,
+  "screened_exclusions": [
+    {
+      "screen_id": "SCR-001",
+      "source_id": "SRC-SOCIAL",
+      "locator": "public X/Twitter UC mentions",
+      "decision": "exclude_source",
+      "code": "EX-TOS",
+      "reason": "Reliable public collection without login wall not available for Wave 1; source marked exclude/conditional fail."
+    },
+    {
+      "screen_id": "SCR-002",
+      "source_id": "SRC-TRUSTPILOT",
+      "locator": "https://www.trustpilot.com/review/urbancompany.com.au",
+      "decision": "exclude_item",
+      "code": "EX-NON-INDIA",
+      "reason": "Australia market reviews; out of India geography focus."
+    },
+    {
+      "screen_id": "SCR-003",
+      "source_id": "SRC-APP-IOS",
+      "locator": "https://apps.apple.com/au/app/urban-company-home-services/id1032480595",
+      "decision": "exclude_item",
+      "code": "EX-NON-INDIA",
+      "reason": "Australia App Store reviews used only as access check; not included in India corpus."
+    },
+    {
+      "screen_id": "SCR-004",
+      "source_id": "SRC-TRUSTPILOT",
+      "locator": "https://www.trustpilot.com/review/www.urbancompany.com",
+      "decision": "exclude_item",
+      "code": "EX-INSTAHELP-PRIMARY",
+      "reason": "InstaHelp / maid-pack reviews (e.g. Insta pack expiry, helper OTP issues) screened out as primary InstaHelp signal per Phase 0 rules."
+    },
+    {
+      "screen_id": "SCR-005",
+      "source_id": "SRC-REDDIT",
+      "locator": "https://www.reddit.com/r/navimumbai/comments/1dyugil/are_you_comfortable_calling_urbanclap_people_over/lcguhzj/",
+      "decision": "exclude_item",
+      "code": "EX-PRO-ONLY",
+      "reason": "Comment soliciting DM for massage appointments — promotional/pro acquisition, not customer journey evidence."
+    },
+    {
+      "screen_id": "SCR-006",
+      "source_id": "SRC-TRUSTPILOT",
+      "locator": "https://www.trustpilot.com/review/www.urbancompany.com",
+      "decision": "exclude_item",
+      "code": "EX-NON-INDIA",
+      "reason": "UAE credit-card complaint explicitly about UAE market operations."
+    },
+    {
+      "screen_id": "SCR-007",
+      "source_id": "n/a",
+      "locator": "urbancompany.com logged-in account/bookings paths",
+      "decision": "exclude_item",
+      "code": "EX-LOGIN-UC",
+      "reason": "Hard block — never collected."
+    }
+  ],
+  "notes": [
+    "Prefer diversity over volume; Trustpilot skew acknowledged in coverage bias notes.",
+    "YouTube items are creator reviews and flagged as paraphrase/summary of public video content.",
+    "Company disclosures kept separable via source_class."
+  ]
+}
