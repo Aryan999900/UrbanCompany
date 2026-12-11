@@ -11,6 +11,13 @@ export function AppNav() {
   return (
     <header className="app-nav sticky top-0 z-40">
       <div className="app-nav__inner">
+        <Link href="/" className="app-nav__brand" aria-label="Urban Company home">
+          <span className="app-nav__mark" aria-hidden="true">
+            uc
+          </span>
+          <span className="hidden sm:inline">Urban Company</span>
+        </Link>
+
         <nav aria-label="Main" className="app-nav__links">
           {NAV_LINKS.map((link) => {
             const active = isActivePath(pathname, link);

@@ -1,18 +1,21 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { DM_Sans, JetBrains_Mono } from "next/font/google";
 import { AppNav } from "@/components/AppNav";
 import { Atmosphere } from "@/components/Atmosphere";
 import { ThemeScript } from "@/components/ThemeScript";
 import "./globals.css";
 
-const geist = Geist({
+/** Clean product sans close to Urban Company’s system UI feel. */
+const dmSans = DM_Sans({
   variable: "--font-body",
   subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
 });
 
-const geistMono = Geist_Mono({
+const jetbrainsMono = JetBrains_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+  weight: ["400", "500"],
 });
 
 export const metadata: Metadata = {
@@ -26,13 +29,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="en"
       suppressHydrationWarning
-      className={`${geist.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${dmSans.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
       <body className="app-bg flex min-h-full flex-col text-[var(--foreground)]">
         <ThemeScript />
         <Atmosphere />
         <AppNav />
-        <div className="flex flex-1 flex-col">{children}</div>
+        <div className="app-content flex flex-1 flex-col">{children}</div>
       </body>
     </html>
   );
